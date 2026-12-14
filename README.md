@@ -42,7 +42,7 @@ Python dependencies are in `extraction/scripts/requirements.txt`.
 
 ## Spatial datasets
 
-Step 4 fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, clip them to South America, and save them in `/data/Datasets` with the file names below.
+Step 4 fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, clip them to South America, and save them in `/data/Datasets` with the file names below. Copy `extraction/datasets/vocabularies_new.xlsx` and `reference_data/grid/MAPHSA_Grid.gpkg` from this repository into the same folder, because the script reads them from there too.
 
 | Fields filled | Dataset | File |
 | --- | --- | --- |
