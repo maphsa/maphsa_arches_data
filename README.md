@@ -10,35 +10,57 @@ Resource models, thesauri, ontologies and data processing scripts for the Arches
 - `extraction/`: nightly export, quality control and enrichment scripts
 - `extraction/datasets/vocabularies_new.xlsx`: lookup tables that turn dataset classes into MAPHSA terms
 
+## Loading into Arches
+
+MAPHSA runs on Arches 7.6.5. From your Arches project folder, load the files in this order, replacing `DATA` with the path to this repository:
+
+1. Ontology: `python manage.py load_ontology -s DATA/ontology`
+2. Thesauri, once per file in `reference_data/concepts/`: `python manage.py packages -o import_reference_data -s "DATA/reference_data/concepts/FILE.xml" -ow overwrite -st keep`
+3. Collections: `python manage.py packages -o import_reference_data -s DATA/reference_data/collections/collections.xml -ow overwrite -st keep`
+4. Resource models: `python manage.py packages -o import_graphs -s DATA/resource_models`
+
+The resource models depend on the thesauri and collections, so keep this order.
+
 ## Extraction pipeline
 
-`extraction/data_extraction_control_pipeline.sh` runs every night on the MAPHSA server. It:
+`extraction/data_extraction_control_pipeline.sh` runs once a day on the MAPHSA server. It:
 
-1. Exports the four resource models to CSV.
+1. Exports the four resource models to CSV, using the `.mapping` files in `extraction/export/`.
 2. Reports missing fields and unlinked Information Resource and Radiocarbon Date records.
-3. Keeps the Heritage Locations edited in the last 24 hours.
+3. Keeps the Heritage Locations edited in the last 24 hours, using the Arches edit history.
 4. Enriches them with the spatial datasets below and imports them back into Arches.
 5. Fills empty Recorder fields with the person who last edited the record.
 
-The scripts need the Arches login in `extraction/credentials.env`. Copy `credentials.env.example` and fill in your own values. Python dependencies are in `extraction/scripts/requirements.txt`.
+The scripts are written for the MAPHSA server, so adapt these before running them elsewhere:
+
+- Paths: the Arches project is in `/home/arches-admin/maphsa_arches`, its Python environment in `/home/arches-admin/ENV`, this `extraction/` folder in `/home/arches-admin/extraction` and the spatial datasets in `/data/Datasets`.
+- Server address: `ARCHES_URL` in the pipeline script.
+- Login: copy `extraction/credentials.env.example` to `credentials.env` and fill in an Arches user and the client ID of an OAuth application registered in Arches.
+- Recorders: `fill_recorders_24h.py` and `missing_data_po.py` map MAPHSA's Arches user IDs to their Person/Organization records (`USER_TO_PERSON`). Replace them with your own users.
+
+Python dependencies are in `extraction/scripts/requirements.txt`.
 
 ## Spatial datasets
 
-Step 4 fills these Heritage Location fields from the point's coordinates. The datasets are not included here because of their size; download them from their providers into `/data/Datasets` and keep the file names.
+Step 4 fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, clip them to South America, and save them in `/data/Datasets` with the file names below.
 
 | Fields filled | Dataset | File |
 | --- | --- | --- |
 | Land Cover | [MapBiomas](https://mapbiomas.org/en): Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Peru, Uruguay and Venezuela 2024; Paraguay 2023 | `MapBiomas_<Country>_<Year>.tif` |
 | Land Cover | [ESA WorldCover 10 m 2021 v200](https://doi.org/10.5281/zenodo.7254221): Guyana, Suriname and French Guiana | `ESA_WorldCover_<Country>_2021.tif` |
 | Elevation | [NASA SRTM GL1 v003](https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003) (30 m) | `SRTMGL1_003_South_America.tif` |
-| Country Name, Administrative Division Name and Type | [GADM](https://gadm.org) | `GADM_South_America.gpkg` |
-| Soil Classification | [Harmonized World Soil Database v2](https://doi.org/10.4060/cc3823en) | `HWSD2_South_America.gpkg` |
+| Country Name, Administrative Division Name and Type | [GADM](https://gadm.org), 13 South American countries | `GADM_South_America.gpkg` |
+| Soil Classification | [Harmonized World Soil Database v2.0](https://doi.org/10.4060/cc3823en) (FAO and IIASA) | `HWSD2_South_America.gpkg` |
 | Bedrock Geology | [Geological Map of South America 2019](https://doi.org/10.32685/10.143.2019.929) (CGMW), chronostratigraphic units | `GMSA_Chronostratigraphic_Units.gpkg` |
-| Waterway Name and Type (nearest river, stream or tidal channel) | [OpenStreetMap](https://www.openstreetmap.org) waterways | `OSM_Hydrology_South_America_Waterways.gpkg` |
-| Drainage Basin Name, Drainage Sub-basin Name | [SDG 6 Basin Map](https://www.fao.org/agroinformatics/training-and-resources/data-sets/data-set-detail/hydrological-basins-new-release/en) | `SDG6_Basin_Map_South_America.gpkg` |
+| Waterway Name and Type | [OpenStreetMap](https://www.openstreetmap.org) waterways, edited (see below) | `OSM_Hydrology_South_America_Waterways.gpkg` |
+| Drainage Basin Name, Drainage Sub-basin Name | [SDG 6 Basin Map](https://www.fao.org/agroinformatics/training-and-resources/data-sets/data-set-detail/hydrological-basins-new-release/en) (FAO, 2025): 25 major basins and 1,361 sub-basins | `SDG6_Basin_Map_South_America.gpkg` |
 | MAPHSA Grid Square | MAPHSA grid, in `reference_data/grid/` | `MAPHSA_Grid.gpkg` |
 
-Land Cover combines both sources so that every South American country is covered. MapBiomas does not cover the Guianas, so ESA WorldCover is used there. Paraguay uses 2023 because MapBiomas Paraguay has no 2024 map yet, and 2021 is the latest ESA WorldCover map. The raster classes are converted to MAPHSA terms with the `MapBiomas` and `ESA-Guianas` sheets of `vocabularies_new.xlsx`, and soil codes with its `HWSD` sheet.
+Notes:
+
+- Land Cover combines both sources so that every South American country is covered. MapBiomas does not cover the Guianas, so ESA WorldCover is used there. Paraguay uses 2023 because MapBiomas Paraguay has no 2024 map yet, and 2021 is the latest ESA WorldCover map. Raster classes are converted to MAPHSA terms with the `MapBiomas` and `ESA-Guianas` sheets of `vocabularies_new.xlsx`.
+- Soils use HWSD v2.0 as downloaded from the FAO Soils Portal before version 2.2 replaced it. WRB codes are converted to names with the `HWSD` sheet of `vocabularies_new.xlsx`. Version 2.2 revises the classifications, so check that sheet before switching.
+- The waterways layer keeps only named OpenStreetMap lines tagged as river, stream or tidal channel (388,027 features). Each site gets the nearest one. OpenStreetMap data is © OpenStreetMap contributors, under the ODbL.
 
 ## License
 
