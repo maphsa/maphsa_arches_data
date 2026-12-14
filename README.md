@@ -2,6 +2,8 @@
 
 Resource models, thesauri, ontologies and data processing scripts for the Arches database of MAPHSA (Mapping the Archaeological Pre-Columbian Heritage of South America). Site records are not included.
 
+The Arches project code, and how to install it, are in [maphsa_arches](https://github.com/maphsa/maphsa_arches).
+
 ## Contents
 
 - `ontology/`: CIDOC CRM 6.2 and its extensions
@@ -13,7 +15,7 @@ Resource models, thesauri, ontologies and data processing scripts for the Arches
 
 ## Loading into Arches
 
-MAPHSA runs on Arches 7.6.5. From your Arches project folder, load the files in this order, replacing `DATA` with the path to this repository:
+MAPHSA runs on Arches 7.6.5. After installing [maphsa_arches](https://github.com/maphsa/maphsa_arches) and creating its database, load the files from the Arches project folder in this order, replacing `DATA` with the path to this repository:
 
 1. Ontology: `python manage.py load_ontology -s DATA/ontology`
 2. Thesauri, once per file in `reference_data/concepts/`: `python manage.py packages -o import_reference_data -s "DATA/reference_data/concepts/FILE.xml" -ow overwrite -st keep`
