@@ -31,9 +31,7 @@ import json
 
 # EXPORT DIRECTORY
 
-# Production:
 export_dir = "/home/arches-admin/extraction/export"
-
 
 
 # FIND LATEST RADIOCARBON DATE EXPORT CSV

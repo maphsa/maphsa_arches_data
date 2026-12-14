@@ -46,7 +46,7 @@ from datetime import datetime, timezone, timedelta
 
 HOURS_TO_CHECK = 24
 
-# export_bd.sh treats this exit code as a successful run with no updates
+# data_extraction_control_pipeline.sh treats this exit code as a successful run with no updates
 NO_UPDATES_EXIT_CODE = 2
 
 LOGS_DIR = "/home/arches-admin/extraction/logs"

@@ -14,7 +14,7 @@ The script:
 
 Input files:
 - MAPHSA_Heritage_Location_Resource_Model*_last24h.csv (from the filtered/export directory).
-- Spatial datasets and raster files from the data/Datasets directory.
+- Spatial datasets and raster files from the /data/Datasets directory.
 - vocabularies_new.xlsx
 
 Output:
@@ -269,9 +269,6 @@ def extract_data(df, grid):
     joined["Elevation"] = list(map(int, elevation_values))
 
     # Waterways
-    # joined_m = joined.to_crs(6933)
-    # rivers_m = rivers.to_crs(6933)
-
     joined = gpd.sjoin_nearest(
         joined,
         rivers[["geometry", "name", "waterway"]],
@@ -283,7 +280,6 @@ def extract_data(df, grid):
         "waterway": "Waterway Type"
     })
 
-#    joined["Waterway Type"] = joined["Waterway Type"].str.capitalize()
     joined["Waterway Type"] = joined["Waterway Type"].map({
         "river": "River",
         "stream": "Stream",
@@ -292,8 +288,6 @@ def extract_data(df, grid):
     joined = joined.drop(columns=["index_right"])
 
     # Country
-    # joined = gpd.sjoin(joined, gadm[["NAME_0", "geometry"]], predicate="within", how="left")
-
     joined = gpd.sjoin_nearest(
         joined,
         gadm[["NAME_0", "geometry"]],

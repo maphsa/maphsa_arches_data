@@ -35,9 +35,7 @@ import json
 
 # EXPORT DIRECTORY
 
-# Production:
 export_dir = "/home/arches-admin/extraction/export"
-
 
 
 # FIND LATEST INFORMATION RESOURCE EXPORT CSV

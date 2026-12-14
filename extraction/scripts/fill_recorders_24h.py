@@ -24,13 +24,13 @@ Run from the Arches project (Arches 7.6.5):
     cd /home/arches-admin/maphsa_arches
 
     # Default: check the last 24 hours
-    python3 manage.py shell < /home/arches-admin/extraction/fill_recorders_24h.py
+    python3 manage.py shell < /home/arches-admin/extraction/scripts/fill_recorders_24h.py
 
     # Dry run: report changes without saving
-    DRY_RUN=1 python3 manage.py shell < /home/arches-admin/extraction/fill_recorders_24h.py
-    
+    DRY_RUN=1 python3 manage.py shell < /home/arches-admin/extraction/scripts/fill_recorders_24h.py
+
     # Check the last 48 hours
-    HOURS=48 python3 manage.py shell < /home/arches-admin/extraction/fill_recorders_24h.py
+    HOURS=48 python3 manage.py shell < /home/arches-admin/extraction/scripts/fill_recorders_24h.py
 """
 
 import os

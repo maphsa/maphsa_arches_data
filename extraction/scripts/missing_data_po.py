@@ -25,9 +25,6 @@ import pandas as pd
 import glob
 import os
 import sys
-# Local
-# os.environ.setdefault("DJANGO_SETTINGS_MODULE", "lmaphsa.settings")
-# Production
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "maphsa_arches.settings")
 
 # Add the Arches project directory to Python path
