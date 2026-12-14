@@ -23,22 +23,42 @@ The resource models depend on the thesauri and collections, so keep this order.
 
 ## Extraction pipeline
 
-`extraction/data_extraction_control_pipeline.sh` runs once a day on the MAPHSA server. It:
+`extraction/data_extraction_control_pipeline.sh` keeps the database checked and enriched. Each run:
 
 1. Exports the four resource models to CSV, using the `.mapping` files in `extraction/export/`.
-2. Reports missing fields and unlinked Information Resource and Radiocarbon Date records.
+2. Writes reports of missing fields and of unlinked Information Resource and Radiocarbon Date records (`missing_data_*.csv` and `unlinked_data_*.csv` in `extraction/export/`).
 3. Keeps the Heritage Locations edited in the last 24 hours, using the Arches edit history.
 4. Enriches them with the spatial datasets below and imports them back into Arches.
 5. Fills empty Recorder fields with the person who last edited the record.
 
+### Where and when it runs
+
+The pipeline runs on the Arches server itself, as the user that owns the Arches project. It calls Arches' `manage.py` and reads the Arches database directly, so it cannot run from another computer.
+
+It must run every 24 hours, because each run only picks up the edits made in the previous 24 hours. If a run is skipped, the edits from that day are not enriched. MAPHSA runs it every night around midnight. To schedule it with cron, for example every day at 00:30, add this line to the crontab of the user that owns the Arches project:
+
+```
+30 0 * * * /home/arches-admin/extraction/data_extraction_control_pipeline.sh
+```
+
+Each run appends its output to `extraction/logs/extraction.log`. Enriched files are moved to `extraction/export/files_backup/` and deleted after 180 days.
+
+### Setting it up
+
+1. Copy the `extraction/` folder to the server, to `/home/arches-admin/extraction`.
+2. Create the folders the pipeline writes to. Git cannot store empty folders, so they are not in this repository:
+   `mkdir -p /home/arches-admin/extraction/logs /home/arches-admin/extraction/export/filtered /home/arches-admin/extraction/export/files_backup`
+3. Install the Python dependencies in the Arches environment:
+   `source /home/arches-admin/ENV/bin/activate && pip install -r /home/arches-admin/extraction/scripts/requirements.txt`
+4. Copy `credentials.env.example` to `credentials.env` and fill in an Arches user and the client ID of an OAuth application registered in Arches.
+5. Download the spatial datasets (see below).
+6. Make the script executable (`chmod +x data_extraction_control_pipeline.sh`) and add it to cron.
+
 The scripts are written for the MAPHSA server, so adapt these before running them elsewhere:
 
-- Paths: the Arches project is in `/home/arches-admin/maphsa_arches`, its Python environment in `/home/arches-admin/ENV`, this `extraction/` folder in `/home/arches-admin/extraction` and the spatial datasets in `/data/Datasets`.
+- Paths: the Arches project is in `/home/arches-admin/maphsa_arches`, its Python environment in `/home/arches-admin/ENV`, the `extraction/` folder in `/home/arches-admin/extraction` and the spatial datasets in `/data/Datasets`.
 - Server address: `ARCHES_URL` in the pipeline script.
-- Login: copy `extraction/credentials.env.example` to `credentials.env` and fill in an Arches user and the client ID of an OAuth application registered in Arches.
 - Recorders: `fill_recorders_24h.py` and `missing_data_po.py` map MAPHSA's Arches user IDs to their Person/Organization records (`USER_TO_PERSON`). Replace them with your own users.
-
-Python dependencies are in `extraction/scripts/requirements.txt`.
 
 ## Spatial datasets
 
