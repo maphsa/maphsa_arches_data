@@ -8,7 +8,7 @@ Resource models, thesauri, ontologies and data processing scripts for the Arches
 - `reference_data/`: thesauri, collections and the MAPHSA grid
 - `resource_models/`: Heritage Location, Information Resource, Person/Organization and Radiocarbon Date models
 - `extraction/`: nightly export, quality control and enrichment scripts
-- `extraction/datasets/vocabularies_new.xlsx`: lookup tables that turn dataset classes into MAPHSA terms
+- `extraction/datasets/enrichment_lookup_tables.xlsx`: lookup tables that turn dataset classes into MAPHSA terms
 
 ## Loading into Arches
 
@@ -42,7 +42,7 @@ Python dependencies are in `extraction/scripts/requirements.txt`.
 
 ## Spatial datasets
 
-Step 4 fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, prepare them as described in the notes below, and save them in `/data/Datasets` with these file names. Copy `extraction/datasets/vocabularies_new.xlsx` and `reference_data/grid/MAPHSA_Grid.gpkg` from this repository into the same folder, because the script reads them from there too.
+Step 4 fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, prepare them as described in the notes below, and save them in `/data/Datasets` with these file names. Copy `extraction/datasets/enrichment_lookup_tables.xlsx` and `reference_data/grid/MAPHSA_Grid.gpkg` from this repository into the same folder, because the script reads them from there too.
 
 | Fields filled | Dataset | File |
 | --- | --- | --- |
@@ -58,8 +58,8 @@ Step 4 fills these Heritage Location fields from each site's coordinates. The da
 
 Notes:
 
-- Land Cover combines both sources so that every South American country is covered. MapBiomas does not cover the Guianas, so ESA WorldCover is used there. Paraguay uses 2023 because MapBiomas Paraguay has no 2024 map yet, and 2021 is the latest ESA WorldCover map. Raster classes are converted to MAPHSA terms with the `MapBiomas` and `ESA-Guianas` sheets of `vocabularies_new.xlsx`.
-- Soils use HWSD v2.0 as downloaded from the FAO Soils Portal before version 2.2 replaced it. WRB codes are converted to names with the `HWSD` sheet of `vocabularies_new.xlsx`. Version 2.2 revises the classifications, so check that sheet before switching.
+- Land Cover combines both sources so that every South American country is covered. MapBiomas does not cover the Guianas, so ESA WorldCover is used there. Paraguay uses 2023 because MapBiomas Paraguay has no 2024 map yet, and 2021 is the latest ESA WorldCover map. Raster classes are converted to MAPHSA terms with the `MapBiomas` and `ESA-Guianas` sheets of `enrichment_lookup_tables.xlsx`.
+- Soils use HWSD v2.0 as downloaded from the FAO Soils Portal before version 2.2 replaced it. WRB codes are converted to names with the `HWSD` sheet of `enrichment_lookup_tables.xlsx`. Version 2.2 revises the classifications, so check that sheet before switching.
 - The waterways layer keeps only named OpenStreetMap lines tagged as river, stream or tidal channel (388,027 features). Each site gets the nearest one. OpenStreetMap data is © OpenStreetMap contributors, under the ODbL.
 
 How each file was prepared:

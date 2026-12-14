@@ -15,7 +15,7 @@ The script:
 Input files:
 - MAPHSA_Heritage_Location_Resource_Model*_last24h.csv (from the filtered/export directory).
 - Spatial datasets and raster files from the /data/Datasets directory.
-- vocabularies_new.xlsx
+- enrichment_lookup_tables.xlsx
 
 Output:
 - MAPHSA_Heritage_Location_Resource_Model*_last24h_enriched.csv (saved in the filtered/export directory).
@@ -173,12 +173,12 @@ basins = gpd.read_file(f"{DATASET_DIR}/SDG6_Basin_Map_South_America.gpkg")
 # LOAD VOCABULARIES
 
 mapbiomas_df = pd.read_excel(
-    f"{DATASET_DIR}/vocabularies_new.xlsx",
+    f"{DATASET_DIR}/enrichment_lookup_tables.xlsx",
     sheet_name="MapBiomas"
 )
 
 esa_df = pd.read_excel(
-    f"{DATASET_DIR}/vocabularies_new.xlsx",
+    f"{DATASET_DIR}/enrichment_lookup_tables.xlsx",
     sheet_name="ESA-Guianas"
 )
 
@@ -197,7 +197,7 @@ esa_dict = {
 }
 
 soil_df = pd.read_excel(
-    f"{DATASET_DIR}/vocabularies_new.xlsx",
+    f"{DATASET_DIR}/enrichment_lookup_tables.xlsx",
     sheet_name="HWSD"
 )
 
