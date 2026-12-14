@@ -46,13 +46,13 @@ Step 4 fills these Heritage Location fields from each site's coordinates. The da
 
 | Fields filled | Dataset | File |
 | --- | --- | --- |
-| Land Cover | [MapBiomas](https://mapbiomas.org/en): Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Peru, Uruguay and Venezuela 2024; Paraguay 2023 | `MapBiomas_<Country>_<Year>.tif` |
-| Land Cover | [ESA WorldCover 10 m 2021 v200](https://doi.org/10.5281/zenodo.7254221): Guyana, Suriname and French Guiana | `ESA_WorldCover_<Country>_2021.tif` |
-| Elevation | [NASA SRTM GL1 v003](https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL1.003), resampled to 3 arc-seconds (about 90 m) | `SRTMGL1_003_South_America.tif` |
-| Country Name, Administrative Division Name and Type | [GADM](https://gadm.org), 13 South American countries | `GADM_South_America.gpkg` |
-| Soil Classification | [Harmonized World Soil Database v2.0](https://doi.org/10.4060/cc3823en) (FAO and IIASA) | `HWSD2_South_America.gpkg` |
-| Bedrock Geology | [Geological Map of South America 2019](https://doi.org/10.32685/10.143.2019.929) (CGMW), chronostratigraphic units | `GMSA_Chronostratigraphic_Units.gpkg` |
-| Waterway Name and Type | [OpenStreetMap](https://www.openstreetmap.org) waterways, edited (see below) | `OSM_Hydrology_South_America_Waterways.gpkg` |
+| Land Cover | [MapBiomas](https://brasil.mapbiomas.org/iniciativas-e-produtos/) national initiatives: Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Peru, Uruguay and Venezuela 2024; Paraguay 2023 | `MapBiomas_<Country>_<Year>.tif` |
+| Land Cover | [ESA WorldCover 10 m 2021 v200](https://zenodo.org/records/7254221): Guyana, Suriname and French Guiana | `ESA_WorldCover_<Country>_2021.tif` |
+| Elevation | NASA SRTM GL1 v003 (`SRTMGL1_003`), from [NASA Earthdata Search](https://search.earthdata.nasa.gov/), resampled from 1 to 3 arc-seconds (about 90 m) | `SRTMGL1_003_South_America.tif` |
+| Country Name, Administrative Division Name and Type | [GADM](https://gadm.org/formats.html), 13 South American countries | `GADM_South_America.gpkg` |
+| Soil Classification | [Harmonized World Soil Database v2.0](https://doi.org/10.4060/cc3823en) (FAO and IIASA; [current HWSD page](https://www.fao.org/land-water/resources/tools/databases/hwsd/en)) | `HWSD2_South_America.gpkg` |
+| Bedrock Geology | [Geological Map of South America 2019](https://www2.sgc.gov.co/MGC/Paginas/gmsa5M2019.aspx) (CGMW, [DOI](https://doi.org/10.32685/10.143.2019.929)), chronostratigraphic units | `GMSA_Chronostratigraphic_Units.gpkg` |
+| Waterway Name and Type | [OpenStreetMap](https://www.openstreetmap.org) waterways from the [Geofabrik South America extract](https://download.geofabrik.de/south-america.html), edited (see below) | `OSM_Hydrology_South_America_Waterways.gpkg` |
 | Drainage Basin Name, Drainage Sub-basin Name | [SDG 6 Basin Map](https://www.fao.org/agroinformatics/training-and-resources/data-sets/data-set-detail/hydrological-basins-new-release/en) (FAO, 2025): 25 major basins and 1,361 sub-basins | `SDG6_Basin_Map_South_America.gpkg` |
 | MAPHSA Grid Square | MAPHSA grid, in `reference_data/grid/` | `MAPHSA_Grid.gpkg` |
 
@@ -66,11 +66,11 @@ How each file was prepared:
 
 - MapBiomas: one map per country, as downloaded, with no clipping or merging.
 - ESA WorldCover: one map per country, cut to that country's area.
-- SRTM: tiles merged into one rectangle (110° W to 28° W, 56° S to 21° N) and resampled to 3 arc-seconds.
+- SRTM: 1 arc-second tiles merged into one rectangle (110° W to 28° W, 56° S to 21° N) and resampled to 3 arc-seconds.
 - GADM: only the 13 South American countries are kept. Boundaries are unchanged.
 - HWSD: cut to the rectangle that contains the GADM file, so it also covers Central America, the Caribbean and the Falklands.
 - GMSA: as downloaded. The map already covers only South America.
-- OpenStreetMap: South American waterways, including the Falklands, filtered as described above.
+- OpenStreetMap: the Geofabrik South America extract (which includes the Falklands), filtered as described above.
 - SDG 6 Basin Map: the South American basins, which reach into Panama and include the Falklands.
 
 None of the layers was cut with the GADM country outlines. All sites are in South America, so the extra areas don't affect the results.
