@@ -35,7 +35,7 @@ The resource models depend on the thesauri and collections, so keep this order.
 
 The pipeline runs on the Arches server itself, as the user that owns the Arches project. It calls Arches' `manage.py` and reads the Arches database directly, so it cannot run from another computer.
 
-It must run every 24 hours, because each run only picks up the edits made in the previous 24 hours. If a run is skipped, the edits from that day are not enriched. MAPHSA runs it every night around midnight. To schedule it with cron, for example every day at 00:30, add this line to the crontab of the user that owns the Arches project:
+It must run every 24 hours, because each run only picks up the edits made in the previous 24 hours. If a run is skipped, the edits from that day are not enriched. MAPHSA runs it every night with cron. To schedule it, for example every day at 00:30, add this line to the crontab of the user that owns the Arches project:
 
 ```
 30 0 * * * /home/arches-admin/extraction/data_extraction_control_pipeline.sh
