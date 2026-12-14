@@ -9,6 +9,7 @@ Resource models, thesauri, ontologies and data processing scripts for the Arches
 - `resource_models/`: Heritage Location, Information Resource, Person/Organization and Radiocarbon Date models
 - `extraction/`: nightly export, quality control and enrichment scripts
 - `extraction/datasets/enrichment_lookup_tables.xlsx`: lookup tables that turn dataset classes into MAPHSA terms
+- `extraction/datasets/MAPHSA_Grid.gpkg`: the MAPHSA grid, 532 squares used for the MAPHSA Grid Square field
 
 ## Loading into Arches
 
@@ -62,7 +63,7 @@ The scripts are written for the MAPHSA server, so adapt these before running the
 
 ## Spatial datasets
 
-Step 4 fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, prepare them as described in the notes below, and save them in `/data/Datasets` with these file names. Copy `extraction/datasets/enrichment_lookup_tables.xlsx` from this repository into the same folder, because the script reads it from there too.
+Step 4 fills these Heritage Location fields from each site's coordinates. The datasets are too large to include here. Download them from their providers, prepare them as described in the notes below, and save them in `/data/Datasets` with these file names. Copy `enrichment_lookup_tables.xlsx` and `MAPHSA_Grid.gpkg` from `extraction/datasets/` in this repository into the same folder, because the script reads them from there too.
 
 | Fields filled | Dataset | File |
 | --- | --- | --- |
@@ -74,7 +75,7 @@ Step 4 fills these Heritage Location fields from each site's coordinates. The da
 | Bedrock Geology | [Geological Map of South America 2019](https://www2.sgc.gov.co/MGC/Paginas/gmsa5M2019.aspx) (CGMW, [DOI](https://doi.org/10.32685/10.143.2019.929)), chronostratigraphic units | `GMSA_Chronostratigraphic_Units.gpkg` |
 | Waterway Name and Type | [OpenStreetMap](https://www.openstreetmap.org) waterways from the [Geofabrik South America extract](https://download.geofabrik.de/south-america.html), edited (see below) | `OSM_Hydrology_South_America_Waterways.gpkg` |
 | Drainage Basin Name, Drainage Sub-basin Name | [SDG 6 Basin Map](https://www.fao.org/agroinformatics/training-and-resources/data-sets/data-set-detail/hydrological-basins-new-release/en) (FAO, 2025): 25 major basins and 1,361 sub-basins | `SDG6_Basin_Map_South_America.gpkg` |
-| MAPHSA Grid Square | MAPHSA's own grid, not published here | `MAPHSA_Grid.gpkg` |
+| MAPHSA Grid Square | MAPHSA's own grid, included in this repository | `MAPHSA_Grid.gpkg` |
 
 Notes:
 
