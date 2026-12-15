@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/ca74de16-ecaf-4b57-a3a2-5a1f557a0957">
+    <skos:scopeNote xml:lang="en">{"id": "f2b739da-1677-4413-ade4-e4a1133bbb51", "value": "UNESCO World Heritage Sites which are considered to be experiencing conditions which threaten the very characteristics for which a property was inscribe on the list.  https://whc.unesco.org/en/danger/"}</skos:scopeNote>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ca5778d1-66c5-4d59-957e-267d9c0e056e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/57e29b22-ea6c-43b8-8883-f582711eaf79"/>
+        <dcterms:title xml:lang="en">{"id": "7d00942e-fc49-4495-9c4e-f846a24770f3", "value": "Level of Protection"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/09a114a3-ab97-4088-b194-b6420e6bd825"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/751efd3a-9ead-4818-9665-9fbe17804c93"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ca74de16-ecaf-4b57-a3a2-5a1f557a0957"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3bb961b5-ed08-45e6-9451-ac261cddf403"/>
+        <dcterms:identifier xml:lang="en">{"id": "a6d85b4f-a05b-4814-8dde-74cbd99d6e00", "value": "http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/fed3f66f-9469-4e93-98a7-0f47de61c129"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d61d9903-d3de-4670-a6d7-3be6e86f8615"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6ce6d69f-620f-420a-8b55-bb3da8f3b923"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">{"id": "fb72e493-3ea1-4729-b663-f7dbbbcbd0f7", "value": "UNESCO World Heritage in Danger List"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "480ffdcd-c7fc-4ab5-ac39-9904be774ccd", "value": "http://localhost:8000/ca74de16-ecaf-4b57-a3a2-5a1f557a0957"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3bb961b5-ed08-45e6-9451-ac261cddf403">
+    <dcterms:identifier xml:lang="en">{"id": "0d332839-9292-4985-8950-2d701022266b", "value": "http://localhost:8000/3bb961b5-ed08-45e6-9451-ac261cddf403"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"/>
+    <skos:scopeNote xml:lang="en">{"id": "0fecb92c-3fc1-4bc7-ac1f-9a5de46f494f", "value": "On an official national register/inventory not specifically listed below"}</skos:scopeNote>
+    <skos:prefLabel xml:lang="en">{"id": "2883e147-ef07-4e04-9bb6-893c11a9e96c", "value": "National Register"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6ce6d69f-620f-420a-8b55-bb3da8f3b923">
+    <skos:inScheme rdf:resource="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"/>
+    <skos:scopeNote xml:lang="en">{"id": "e652b4ec-cf01-4d28-89e5-973f41bf5b96", "value": "Sites under consideration by UNESCO to be added to the World Heritage List. https://whc.unesco.org/en/tentativelists/"}</skos:scopeNote>
+    <skos:prefLabel xml:lang="en">{"id": "9cf3592a-cbb0-4235-b5c6-f57a958caf9a", "value": "UNESCO World Heritage Tentative List"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "1b027285-68d7-4807-944b-c82abbfedfec", "value": "http://localhost:8000/6ce6d69f-620f-420a-8b55-bb3da8f3b923"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ca5778d1-66c5-4d59-957e-267d9c0e056e">
+    <skos:scopeNote xml:lang="en">{"id": "743bfdec-3fe9-406f-ae24-bbfdeb7c8096", "value": "On an official local register/inventory, i.e. below the national level, not specifically listed below"}</skos:scopeNote>
+    <skos:prefLabel xml:lang="en">{"id": "59d9df25-69c0-4d1c-a5cf-1def21578261", "value": "Local Register"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "10e46057-5c7f-4a36-806e-35c3033479fe", "value": "http://localhost:8000/ca5778d1-66c5-4d59-957e-267d9c0e056e"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/751efd3a-9ead-4818-9665-9fbe17804c93">
+    <dcterms:identifier xml:lang="en">{"id": "1d651ca6-6219-4330-84dd-f472174fd382", "value": "http://localhost:8000/751efd3a-9ead-4818-9665-9fbe17804c93"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "2d0abe5d-350e-4dd4-a8b4-791a8428ffba", "value": "UNESCO World Heritage List"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "7b123442-334b-448f-9011-31a98d2d72b0", "value": "Sites designated by UNESCO as having cultural, historical, scientific or other significance and considered to be of outstanding value to humanity.  https://whc.unesco.org/en/list/"}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/fed3f66f-9469-4e93-98a7-0f47de61c129">
+    <skos:prefLabel xml:lang="en">{"id": "988c2204-b6b9-41a0-abbf-b4e0ac1265a4", "value": "Overlaps Protected Area"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"/>
+    <dcterms:identifier xml:lang="en">{"id": "8969eacb-235c-4c0e-830a-780602f79246", "value": "http://localhost:8000/fed3f66f-9469-4e93-98a7-0f47de61c129"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/57e29b22-ea6c-43b8-8883-f582711eaf79">
+    <skos:scopeNote xml:lang="en">{"id": "db490328-32c1-43a4-b446-c558cf7fea22", "value": "Nominated for certain listing/registering or protections but not yet protected"}</skos:scopeNote>
+    <skos:inScheme rdf:resource="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"/>
+    <dcterms:identifier xml:lang="en">{"id": "7077a43f-a4fb-40c6-ab4a-9fb9b6db7f20", "value": "http://localhost:8000/57e29b22-ea6c-43b8-8883-f582711eaf79"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "fed6e242-86c7-4616-9085-2641e9b3b1eb", "value": "Nominated"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d61d9903-d3de-4670-a6d7-3be6e86f8615">
+    <skos:prefLabel xml:lang="en">{"id": "b903fee9-611f-4a3a-ab28-2a14c2305e25", "value": "Not Protected"}</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">{"id": "94d3936a-f61d-4d16-9fff-74e49cb5e7f4", "value": "Not yet protected under any designation but may be listed as an archaeological site or historical building"}</skos:scopeNote>
+    <dcterms:identifier xml:lang="en">{"id": "69b0aa42-bdd4-4464-9c98-342280209c1f", "value": "http://localhost:8000/d61d9903-d3de-4670-a6d7-3be6e86f8615"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/09a114a3-ab97-4088-b194-b6420e6bd825">
+    <dcterms:identifier xml:lang="en">{"id": "6262ebb7-cf9a-4c41-b314-8212d794d925", "value": "http://localhost:8000/09a114a3-ab97-4088-b194-b6420e6bd825"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "709a8e89-b29e-4125-b8e1-4c5c37d7f463", "value": "Unknown"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/9d99bbd9-1704-42ec-bd4b-f5bb2b7a5f9c"/>
+    <skos:scopeNote xml:lang="en">{"id": "82a0247d-af3b-4da8-8969-c689e033be05", "value": "Unknown whether it is listed, registered or protected"}</skos:scopeNote>
+  </skos:Concept>
+</rdf:RDF>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <skos:Concept rdf:about="http://localhost:8000/7a9e6a4f-cfd6-41b2-8295-f518e08be614">
+    <dcterms:identifier xml:lang="en">{"id": "3a5d9617-30b7-428f-81a2-cdcd712f5db4", "value": "http://localhost:8000/7a9e6a4f-cfd6-41b2-8295-f518e08be614"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "ffb18d83-e129-4e27-9e43-86077da09e54", "value": "95.4% (2 sigma)"}</skos:prefLabel>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/19a0282e-32fe-498d-96da-ba53fb30ec78">
+        <dcterms:identifier xml:lang="en">{"id": "d7f3a93d-3c6c-4c4b-8c08-b3fd2c3990e1", "value": "http://localhost:8000/19a0282e-32fe-498d-96da-ba53fb30ec78"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7a9e6a4f-cfd6-41b2-8295-f518e08be614"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8b984b19-3656-4d23-b24d-b13a0722f700"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3a6bdb83-cc0a-413f-8d8b-96f9c915931b"/>
+        <dcterms:title xml:lang="en">{"id": "7de8daf6-7d67-4030-8c54-3fee0abe9938", "value": "Confidence Interval"}</dcterms:title>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3a6bdb83-cc0a-413f-8d8b-96f9c915931b">
+    <skos:inScheme rdf:resource="http://localhost:8000/19a0282e-32fe-498d-96da-ba53fb30ec78"/>
+    <dcterms:identifier xml:lang="en">{"id": "ac287b3b-db2a-401e-8868-8f4d0535b9b5", "value": "http://localhost:8000/3a6bdb83-cc0a-413f-8d8b-96f9c915931b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "f79ad781-94c5-419c-ab06-bf395d87472d", "value": "99.7% (3 sigma)"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8b984b19-3656-4d23-b24d-b13a0722f700">
+    <skos:inScheme rdf:resource="http://localhost:8000/19a0282e-32fe-498d-96da-ba53fb30ec78"/>
+    <skos:prefLabel xml:lang="en">{"id": "2488e9ce-7c5f-4d10-af00-d4a2fc197a17", "value": "68.2% (1 sigma)"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "9654b7cd-11ba-4965-8fc3-b9cb643256c2", "value": "http://localhost:8000/8b984b19-3656-4d23-b24d-b13a0722f700"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

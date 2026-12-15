@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <skos:Concept rdf:about="http://localhost:8000/4dcb28a1-0976-4038-b2ca-a59a4b702ce9">
+    <skos:prefLabel xml:lang="en">{"id": "cb3cc7ac-079f-463e-9da2-7c34fe32f9c0", "value": "Definite"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "b828be7e-d0c9-41c5-8828-c6ef4437aada", "value": "http://localhost:8000/4dcb28a1-0976-4038-b2ca-a59a4b702ce9"}</dcterms:identifier>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/7d27ea89-4cff-4a6b-b03e-636c5f5c99c3">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/12982c90-2b00-4578-83bb-eb78b010ad32"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c7d62de5-82b9-4979-bc17-6c9027ae51a1"/>
+        <dcterms:title xml:lang="en">{"id": "9c2c1e67-f9c3-45c5-bed9-d5ea4db5ec6c", "value": "Reliability"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/382acd93-ef65-420e-8abe-810e0e1960bc"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4dcb28a1-0976-4038-b2ca-a59a4b702ce9"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ffa3ee46-8ccc-4eea-a9ff-0fe216087bdd"/>
+        <dcterms:identifier xml:lang="en">{"id": "29ad274c-fe1a-4e06-b06c-1c7eb7893e47", "value": "http://localhost:8000/7d27ea89-4cff-4a6b-b03e-636c5f5c99c3"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/63fe0bfb-1ee5-4a68-89ba-5f4e0b16d6b5"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c7d62de5-82b9-4979-bc17-6c9027ae51a1">
+    <skos:inScheme rdf:resource="http://localhost:8000/7d27ea89-4cff-4a6b-b03e-636c5f5c99c3"/>
+    <skos:prefLabel xml:lang="en">{"id": "65abbe6d-f547-4cb9-9084-b7dede25ed47", "value": "Medium"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "6913364d-38dc-4bda-bed8-8600d32e87c7", "value": "http://localhost:8000/c7d62de5-82b9-4979-bc17-6c9027ae51a1"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ffa3ee46-8ccc-4eea-a9ff-0fe216087bdd">
+    <dcterms:identifier xml:lang="en">{"id": "b00434b8-5890-4a29-9c1e-7de4cc60b153", "value": "http://localhost:8000/ffa3ee46-8ccc-4eea-a9ff-0fe216087bdd"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/7d27ea89-4cff-4a6b-b03e-636c5f5c99c3"/>
+    <skos:prefLabel xml:lang="en">{"id": "06b68de6-9846-42b6-a6bd-4195f9a0701f", "value": "Negligible"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/382acd93-ef65-420e-8abe-810e0e1960bc">
+    <skos:prefLabel xml:lang="en">{"id": "bc73f322-d130-443f-8569-dd023620262a", "value": "High"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/7d27ea89-4cff-4a6b-b03e-636c5f5c99c3"/>
+    <dcterms:identifier xml:lang="en">{"id": "ee15f92c-e25a-4880-be49-432c28afb0f0", "value": "http://localhost:8000/382acd93-ef65-420e-8abe-810e0e1960bc"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/63fe0bfb-1ee5-4a68-89ba-5f4e0b16d6b5">
+    <skos:prefLabel xml:lang="en">{"id": "0c75e1b4-78e0-4184-a36f-643c3fb6d10e", "value": "Low"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "b8bf8ca5-0497-498f-9725-6f991f8a1927", "value": "http://localhost:8000/63fe0bfb-1ee5-4a68-89ba-5f4e0b16d6b5"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/7d27ea89-4cff-4a6b-b03e-636c5f5c99c3"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/12982c90-2b00-4578-83bb-eb78b010ad32">
+    <skos:prefLabel xml:lang="en">{"id": "dc03665b-5022-4b23-9ac4-331857f6304d", "value": "Unknown"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "71a7abc7-1a78-409b-88c6-80985b6db49f", "value": "http://localhost:8000/12982c90-2b00-4578-83bb-eb78b010ad32"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/7d27ea89-4cff-4a6b-b03e-636c5f5c99c3"/>
+  </skos:Concept>
+</rdf:RDF>

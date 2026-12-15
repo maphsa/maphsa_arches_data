@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <skos:Concept rdf:about="http://localhost:8000/692f4f12-0863-4641-b47b-222f6e06ab83">
+    <dcterms:identifier xml:lang="en">{"id": "9baed167-3e7e-4cc9-8134-eae3400f207c", "value": "http://localhost:8000/692f4f12-0863-4641-b47b-222f6e06ab83"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "9fc895ad-712b-44a0-af7f-948b04f06932", "value": "Tierralta"}</skos:prefLabel>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97">
+        <dcterms:identifier xml:lang="en">{"id": "7ba47895-452b-4761-b614-24a238168c0d", "value": "http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/57ee8c64-03a9-4b8f-bc43-53f9f14ce5ba"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/46d14bf9-1ef5-485c-9bd3-50d4381e7fcd"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3e7c3efd-5c01-47d4-91ba-9ac159869c70"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/55954b18-716b-4090-8b5c-440fa4f56959"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9ce001d6-7ad7-47c4-90e0-3f98dcbf2db3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c5015ef5-73b4-4520-b996-b7d9d6bcc14c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/d33ceb49-a1fc-440a-b479-4c1921252afe"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c87035b8-2620-4859-bad0-688ac4dfed4c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2c76413e-8147-457d-a09e-f84b5e046a47"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0ee1d96b-a8fa-43fe-86b3-e61d0691152e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b967f72e-6cbc-48b8-852d-86168c738d38"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9fb9b7c1-206b-4267-aefa-da675ec57725"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/137e17ec-8dbe-4fe5-b2b4-220b1e8c412d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6deba74b-b8b0-4b97-a574-4c2b5bafa3a2"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e886b808-39a8-4319-8f0b-3e5c8bb9561d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a7d2d6b1-da31-4e3a-9f6b-229f095c9c82"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/78d7468a-6863-482e-8992-5ef0a9d1aed3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4ae3d31c-245e-4928-adb2-8132fc60d2e7"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/547f936b-2ae2-49d9-a963-0b4963e18bc4"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/aa856a20-df4c-4f5e-ad5f-44a51f88bd0f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/378aaa48-6dd9-4215-b3c8-cd7381b8860b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5b8ebfaa-d0c7-4b79-827e-bb3253e2411f"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1259359e-dbdf-4338-8e1b-e9b83b4c5e23"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9a3bd39a-b733-4b73-ad41-b06275815305"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3045b96a-1f5e-44dc-81a9-64dc9799d431"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b6be1df2-e32c-4ef4-8ef9-674606417abc"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2116cf22-dfbb-4c49-bd4f-dd11eb8769ad"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7e19ce7c-bc70-4614-87f8-b4282fb2acf9"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/11a1f339-d37a-4ffb-88b1-b590be99c9ca"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/692f4f12-0863-4641-b47b-222f6e06ab83"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/98241213-85a5-4d03-bf79-bad5231c9b94"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bfe4c367-d053-4244-9b18-908fccf0e0f4"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/991c398c-00f4-4286-ac8e-4072f3e6c7cf"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/133d0012-f28f-4e4a-8ed6-19c7ea09351c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f38b741d-6a4c-44bb-b676-4785b1746463"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/995344b8-9e1d-4a1a-a5a7-0ee7f54320da"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/42c8bf14-4647-49f9-a813-75f8fa616291"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/27e18dc0-4c54-46e5-a6bf-6c36d79d8c67"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6cda1f22-7265-4a49-b340-5f3166b62011"/>
+        <dcterms:title xml:lang="en">{"id": "a7836dea-ea67-444c-8fc5-48392e1e2f0f", "value": "Cultural Affiliation"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/73698062-ba23-40a0-8fd9-79da381d689d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0c2ab347-3aff-450d-a31c-e09d4c8cf81e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/83de83d0-07fe-4905-9c73-6fb3ee99e1c8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7a7ff7c7-c365-4a95-a21d-80963c1eb3c0"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/b15067a3-36c4-4546-9d5e-931e69c31efc"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/68714322-077c-4715-8697-e376dbf048f8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/ea239940-7b25-4e81-88a4-d1a2077eadc8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e03982ff-28de-40ce-b6a3-2e5f7fe47d0d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/0732303d-1aeb-472f-a7aa-d6a3433ea022"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/794b741e-e49a-4785-bd6e-ddc4dfe3691e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4c290e27-afab-41a1-995c-af3efcde9bfb"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/f89de7eb-072a-4348-bf48-3a24aad23887"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/302b0f8f-8c38-4424-a8da-69d37b9a70f8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/77d7213a-c2c3-4608-8138-baa20860ae73"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/61bd1952-e110-48dc-b2e7-1b3d07500692"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/aa4e35ca-eaea-48c0-a9c0-b576598c51f8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5ab62fc9-43b7-4930-886e-5f36d671129a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7fa50982-1a23-48fe-a4e2-9241ff7831ee"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/be04da91-3ec6-49dd-b08d-4128178a402d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/5b3c4e4e-afe5-49f4-b15f-ca61c079c4f6"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/98e84a3e-6b52-4007-9e69-00826170c61b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/6bcd7607-a664-477a-b626-33b9d61c6190"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/def95676-c3ab-4c80-ba8b-c3a3494d275a"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/1ae4f598-40bd-4a27-8e69-87edbe83685c"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/3305c42b-3eae-4fc9-8dd6-2f13438b459e"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7873932a-69f3-49f1-988a-a045c6f4ca1d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/2cb8ac91-5e98-4fb5-8f4e-1c01cbbb4670"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/958500b0-21f9-49d2-a23a-d319f1bc5faf"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e98c8ab9-1037-4732-a44c-d7659fa8f2b3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e0298ad5-2f7c-4c5f-8e38-7111daec71d8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/476ecd1e-eb87-4606-8bf5-79fdb7352680"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/fedb1de5-4b80-4193-a333-9697750853af"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4065b72f-f840-4c90-a83f-05fa27f7603d"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/727117bf-27b7-4fe3-bdfa-053ffc746d84"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a22bf712-2597-49e7-8460-337d4b8d75fe"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6deba74b-b8b0-4b97-a574-4c2b5bafa3a2">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "4be222e5-dc7f-48e9-a12b-acf473a6b9a5", "value": "Early Formative"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0ee1d96b-a8fa-43fe-86b3-e61d0691152e">
+    <skos:prefLabel xml:lang="en">{"id": "df6a2b73-6721-4fc4-9627-c4825ce8c888", "value": "Tupi"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "0dca23c5-2f4a-4086-bd28-a13be17478c5", "value": "http://localhost:8000/0ee1d96b-a8fa-43fe-86b3-e61d0691152e"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7e19ce7c-bc70-4614-87f8-b4282fb2acf9">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "ef3c686b-60f1-4d69-bb7c-7e023242778e", "value": "http://localhost:8000/7e19ce7c-bc70-4614-87f8-b4282fb2acf9"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "6d769aef-40c1-4565-a0b3-6a2dd65cf301", "value": "Papeba"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/991c398c-00f4-4286-ac8e-4072f3e6c7cf">
+    <skos:prefLabel xml:lang="en">{"id": "4d909050-c5ac-460c-88f1-1dc38d9bcb16", "value": "Incised Brown"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9fb9b7c1-206b-4267-aefa-da675ec57725">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "71dd236c-3384-4546-883b-f93842233c8f", "value": "Panche"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4ae3d31c-245e-4928-adb2-8132fc60d2e7">
+    <skos:prefLabel xml:lang="en">{"id": "572d47e7-17f0-4e23-8c74-389fab7e4a66", "value": "Amazon Polychrome"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "3437e480-5bc8-4dec-b79d-e5160b9410bc", "value": "http://localhost:8000/4ae3d31c-245e-4928-adb2-8132fc60d2e7"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4c290e27-afab-41a1-995c-af3efcde9bfb">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "d59a28da-3a3a-4b99-8232-1ff494702977", "value": "Zambrano"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/68714322-077c-4715-8697-e376dbf048f8">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "ccbb0e35-70a0-4605-97e4-58b74b26c45d", "value": "http://localhost:8000/68714322-077c-4715-8697-e376dbf048f8"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "981ab76b-74d8-4132-9737-f52db8341477", "value": "Guap\u00e9"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9a3bd39a-b733-4b73-ad41-b06275815305">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "f1f1dba3-344c-40e1-8f58-5e9d760d2343", "value": "Chitarero"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "1300e030-7aea-42e5-9e78-9a2cad1338dc", "value": "http://localhost:8000/9a3bd39a-b733-4b73-ad41-b06275815305"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/794b741e-e49a-4785-bd6e-ddc4dfe3691e">
+    <dcterms:identifier xml:lang="en">{"id": "9559199c-a36e-4288-8569-3124d1f68452", "value": "http://localhost:8000/794b741e-e49a-4785-bd6e-ddc4dfe3691e"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "8415ccc7-1060-4d07-8e94-f3801b1796ec", "value": "Catanga"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/42c8bf14-4647-49f9-a813-75f8fa616291">
+    <skos:prefLabel xml:lang="en">{"id": "a7167ce9-5c76-4f29-9c39-05fdfef3e856", "value": "Tupe"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "29311411-5d5e-45c0-9a51-0b3e12d19454", "value": "http://localhost:8000/42c8bf14-4647-49f9-a813-75f8fa616291"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/fedb1de5-4b80-4193-a333-9697750853af">
+    <dcterms:identifier xml:lang="en">{"id": "db16431e-8722-47f5-b10c-f6a9711eece5", "value": "http://localhost:8000/fedb1de5-4b80-4193-a333-9697750853af"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "ffa2533b-f7b1-41ba-a7ac-dd0d65d08e44", "value": "Zen\u00fa"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5b3c4e4e-afe5-49f4-b15f-ca61c079c4f6">
+    <dcterms:identifier xml:lang="en">{"id": "cc892860-a9e9-4cfc-85d9-3696c89527c7", "value": "http://localhost:8000/5b3c4e4e-afe5-49f4-b15f-ca61c079c4f6"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "c21f6713-ea0f-44a3-8451-b3753fbe9c2b", "value": "Incised Punctate"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/137e17ec-8dbe-4fe5-b2b4-220b1e8c412d">
+    <skos:prefLabel xml:lang="en">{"id": "1fde34c6-8c44-448f-8d7b-b9574a0fe89d", "value": "Descalvado"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "8e35358c-2df1-495f-a860-ca3856420273", "value": "http://localhost:8000/137e17ec-8dbe-4fe5-b2b4-220b1e8c412d"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/def95676-c3ab-4c80-ba8b-c3a3494d275a">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "8d3f3fa1-c928-4bbb-b488-f75e9d991152", "value": "Paleoindian"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e03982ff-28de-40ce-b6a3-2e5f7fe47d0d">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "7649375f-5e82-49c4-acc6-2a0ad0c58fa9", "value": "Crespo"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/73698062-ba23-40a0-8fd9-79da381d689d">
+    <skos:prefLabel xml:lang="en">{"id": "0d4f488f-5f54-4021-a6cb-10cc87b6be9b", "value": "Pedra do Caboclo"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "4d6a4f71-4206-4613-a980-ebb0470184bb", "value": "http://localhost:8000/73698062-ba23-40a0-8fd9-79da381d689d"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0c2ab347-3aff-450d-a31c-e09d4c8cf81e">
+    <dcterms:identifier xml:lang="en">{"id": "cf72808f-6690-4a74-b349-a26918393db3", "value": "http://localhost:8000/0c2ab347-3aff-450d-a31c-e09d4c8cf81e"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "cca97694-fb22-41c3-932d-ada55d6b806b", "value": "Spanish Colonial"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/727117bf-27b7-4fe3-bdfa-053ffc746d84">
+    <skos:prefLabel xml:lang="en">{"id": "408355d1-2912-4a6f-93e5-7ce90b13c410", "value": "Zoned Hachured"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "ba02a471-79cc-44cf-ba74-632d65d5eea9", "value": "http://localhost:8000/727117bf-27b7-4fe3-bdfa-053ffc746d84"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/46d14bf9-1ef5-485c-9bd3-50d4381e7fcd">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "e41235d1-2023-4995-9b2b-c84bd5a00968", "value": "Barrancoid"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/11a1f339-d37a-4ffb-88b1-b590be99c9ca">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "5565bb38-a19d-4914-a0d5-114031528eb9", "value": "http://localhost:8000/11a1f339-d37a-4ffb-88b1-b590be99c9ca"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "84c8e175-f123-4fe2-99f5-12bd3e64d7d9", "value": "Una"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/0732303d-1aeb-472f-a7aa-d6a3433ea022">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "cec83776-4524-4f39-b8ee-42da1e3200a9", "value": "Chimila"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "47f8f70c-7e8a-4ae3-aa50-8bf1ec25478d", "value": "http://localhost:8000/0732303d-1aeb-472f-a7aa-d6a3433ea022"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/133d0012-f28f-4e4a-8ed6-19c7ea09351c">
+    <skos:prefLabel xml:lang="en">{"id": "f558db4a-31e7-4930-8a54-4c3f3d76e501", "value": "Itaparica"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "0f91fd40-2d71-446c-9b77-cfc15ec6fab6", "value": "http://localhost:8000/133d0012-f28f-4e4a-8ed6-19c7ea09351c"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6cda1f22-7265-4a49-b340-5f3166b62011">
+    <skos:prefLabel xml:lang="en">{"id": "6edf9885-3142-4523-867a-a56ad25d7412", "value": "Mina"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "c8c1dcea-d9ad-4e56-8000-25cb160c745d", "value": "http://localhost:8000/6cda1f22-7265-4a49-b340-5f3166b62011"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7873932a-69f3-49f1-988a-a045c6f4ca1d">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "fe5161c9-d73e-4d23-8f02-409fd7cd0c33", "value": "Late Middle Magdalena"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/d33ceb49-a1fc-440a-b479-4c1921252afe">
+    <skos:prefLabel xml:lang="en">{"id": "d3ed87c0-302e-4714-8a3a-72a6fc48c3dc", "value": "Aratu"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "644a98dc-0187-4308-bc23-63643902f095", "value": "http://localhost:8000/d33ceb49-a1fc-440a-b479-4c1921252afe"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/be04da91-3ec6-49dd-b08d-4128178a402d">
+    <dcterms:identifier xml:lang="en">{"id": "cabb1540-8b7a-442d-9925-6ff8cf8249ed", "value": "http://localhost:8000/be04da91-3ec6-49dd-b08d-4128178a402d"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "b6b4601e-6696-4e1b-8937-fa9d44288922", "value": "Not Informed"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/98e84a3e-6b52-4007-9e69-00826170c61b">
+    <dcterms:identifier xml:lang="en">{"id": "8e9b3212-edbd-4fa1-94e8-07344610ce7c", "value": "http://localhost:8000/98e84a3e-6b52-4007-9e69-00826170c61b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "ce8dde5d-4778-4259-b63e-646be61eb9fe", "value": "Taquara Itarare"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b6be1df2-e32c-4ef4-8ef9-674606417abc">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "7f2b5d38-5ca5-458a-84ae-d82f56cb13d7", "value": "Ranchoid"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f89de7eb-072a-4348-bf48-3a24aad23887">
+    <dcterms:identifier xml:lang="en">{"id": "a3cb0ea7-2290-423c-b75a-155f67e49a1b", "value": "http://localhost:8000/f89de7eb-072a-4348-bf48-3a24aad23887"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "202346d8-09ab-453d-b228-a22ed43144d5", "value": "Tayrona"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bfe4c367-d053-4244-9b18-908fccf0e0f4">
+    <skos:prefLabel xml:lang="en">{"id": "8222671d-408b-46ad-ad66-e004d2d6d674", "value": "Carare"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7a7ff7c7-c365-4a95-a21d-80963c1eb3c0">
+    <skos:prefLabel xml:lang="en">{"id": "a292c8db-9e9a-47bd-b164-0c6ea1c3ab53", "value": "Guayupe"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "7862c8fd-8389-42d1-b1b3-1446dbce2d64", "value": "http://localhost:8000/7a7ff7c7-c365-4a95-a21d-80963c1eb3c0"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e886b808-39a8-4319-8f0b-3e5c8bb9561d">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "d3a7fef7-1b3b-464b-ba9d-f7654b0ce485", "value": "http://localhost:8000/e886b808-39a8-4319-8f0b-3e5c8bb9561d"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "4bafcb10-b6d2-49ec-8b24-62eafd71dd62", "value": "Aruan\u00e3"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/ea239940-7b25-4e81-88a4-d1a2077eadc8">
+    <skos:prefLabel xml:lang="en">{"id": "6b82168e-0357-48a0-9076-71044a6c4010", "value": "Muisca"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "65f197b0-e9d9-4e8e-8236-641e3bf5a1d6", "value": "http://localhost:8000/ea239940-7b25-4e81-88a4-d1a2077eadc8"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/995344b8-9e1d-4a1a-a5a7-0ee7f54320da">
+    <skos:prefLabel xml:lang="en">{"id": "d593c89e-309e-4827-8c06-7b0238f4701f", "value": "Sambaqui"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "e07856a2-a0ad-4399-9a98-132dafafb793", "value": "http://localhost:8000/995344b8-9e1d-4a1a-a5a7-0ee7f54320da"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/77d7213a-c2c3-4608-8138-baa20860ae73">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "22ba0134-901e-4e73-90b4-131e234942a2", "value": "Herrera"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "132a0900-5da2-43e8-8953-402a218b12d7", "value": "http://localhost:8000/77d7213a-c2c3-4608-8138-baa20860ae73"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/f38b741d-6a4c-44bb-b676-4785b1746463">
+    <dcterms:identifier xml:lang="en">{"id": "c4c311a6-d205-4920-9293-485f92016255", "value": "http://localhost:8000/f38b741d-6a4c-44bb-b676-4785b1746463"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "f02e960e-55af-48e1-8a0e-9ffad9b678c1", "value": "Historic"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/98241213-85a5-4d03-bf79-bad5231c9b94">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "8b80a0a8-a7ad-4c51-848c-ce14f6bb5ac0", "value": "Guayabero"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/547f936b-2ae2-49d9-a963-0b4963e18bc4">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "6b12fa95-7a5f-4439-ba2d-45c6d84341c0", "value": "http://localhost:8000/547f936b-2ae2-49d9-a963-0b4963e18bc4"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "0c7ea3c5-4538-49f4-8956-ef1a60c34af7", "value": "Marac\u00e1"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/57ee8c64-03a9-4b8f-bc43-53f9f14ce5ba">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "2aab5452-caab-4055-9675-30e806b82ae0", "value": "http://localhost:8000/57ee8c64-03a9-4b8f-bc43-53f9f14ce5ba"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "e9edad11-a4ce-486a-bd11-4ea68f4d0938", "value": "Uru"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e98c8ab9-1037-4732-a44c-d7659fa8f2b3">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "9d0a9411-b865-4a7a-9a21-28e8f801f8f2", "value": "Puerto Caldas"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "51361ccc-1753-450c-95d6-726e042a09ab", "value": "http://localhost:8000/e98c8ab9-1037-4732-a44c-d7659fa8f2b3"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/aa856a20-df4c-4f5e-ad5f-44a51f88bd0f">
+    <dcterms:identifier xml:lang="en">{"id": "0b4301a8-75ec-4d02-b75d-c6e125f14446", "value": "http://localhost:8000/aa856a20-df4c-4f5e-ad5f-44a51f88bd0f"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "ee4f6632-470a-4456-8f1f-de825583c69a", "value": "Iron\u00e7aba"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5b8ebfaa-d0c7-4b79-827e-bb3253e2411f">
+    <skos:prefLabel xml:lang="en">{"id": "3af8fc5f-19dd-4106-8086-ecb3844febbf", "value": "Granada"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "9b5c1aca-bd6f-4509-92f1-093064d5362c", "value": "http://localhost:8000/5b8ebfaa-d0c7-4b79-827e-bb3253e2411f"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/83de83d0-07fe-4905-9c73-6fb3ee99e1c8">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "30c6f761-c84a-4e96-9fc5-60d5182d1ccf", "value": "Lower Magdalena"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/78d7468a-6863-482e-8992-5ef0a9d1aed3">
+    <skos:prefLabel xml:lang="en">{"id": "64af17fe-5c09-4e8b-b10d-5b0e0d2a496c", "value": "Achagua"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4065b72f-f840-4c90-a83f-05fa27f7603d">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "5f5e632b-7b73-420f-9220-f281038f1efb", "value": "Jamari"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "ab819272-2cd9-4abf-af2a-3978922f9613", "value": "http://localhost:8000/4065b72f-f840-4c90-a83f-05fa27f7603d"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/302b0f8f-8c38-4424-a8da-69d37b9a70f8">
+    <dcterms:identifier xml:lang="en">{"id": "49381e01-bd7d-484b-8cda-9e896353aa36", "value": "http://localhost:8000/302b0f8f-8c38-4424-a8da-69d37b9a70f8"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "282f68bf-577d-4b75-b8a6-8089d7aada68", "value": "Pantanal"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b967f72e-6cbc-48b8-852d-86168c738d38">
+    <dcterms:identifier xml:lang="en">{"id": "8f630f55-f718-453a-b4e9-ae3c8326d028", "value": "http://localhost:8000/b967f72e-6cbc-48b8-852d-86168c738d38"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "5996e22d-5ea9-438f-9bd3-1f76d864300e", "value": "Other"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/9ce001d6-7ad7-47c4-90e0-3f98dcbf2db3">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "625ab704-9bc4-4c3f-9349-2008e6a65f16", "value": "Amazonian"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/aa4e35ca-eaea-48c0-a9c0-b576598c51f8">
+    <skos:prefLabel xml:lang="en">{"id": "46ea5fb3-7e9c-4d44-bdd1-968803c28e2c", "value": "Early Middle Magdalena"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/61bd1952-e110-48dc-b2e7-1b3d07500692">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "f112d49e-94b4-46bc-9bdf-79beff7366b2", "value": "Momil"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/6bcd7607-a664-477a-b626-33b9d61c6190">
+    <dcterms:identifier xml:lang="en">{"id": "43f5037c-689b-436f-93d3-8314d7293184", "value": "http://localhost:8000/6bcd7607-a664-477a-b626-33b9d61c6190"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "e7fcbaa3-dd26-4e14-b18d-4c00349956d9", "value": "Neguanje"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/958500b0-21f9-49d2-a23a-d319f1bc5faf">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "46bd9407-80c2-46ae-a7c8-97f25bbfae83", "value": "Saladoid"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "4d7cbc2d-667e-498e-8846-b09b8d33c0de", "value": "http://localhost:8000/958500b0-21f9-49d2-a23a-d319f1bc5faf"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/2cb8ac91-5e98-4fb5-8f4e-1c01cbbb4670">
+    <skos:prefLabel xml:lang="en">{"id": "16f3fe71-1f07-463b-9b2f-5526ac2c6df8", "value": "Monsu"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c87035b8-2620-4859-bad0-688ac4dfed4c">
+    <dcterms:identifier xml:lang="en">{"id": "a61f996a-b3d9-48af-a208-3da46844a853", "value": "http://localhost:8000/c87035b8-2620-4859-bad0-688ac4dfed4c"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "0f42639a-38fd-4247-9280-5e638822c953", "value": "Bajo Magdalena"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/2c76413e-8147-457d-a09e-f84b5e046a47">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "2fa9ffc4-56c0-4092-ba74-d2b72702c61b", "value": "http://localhost:8000/2c76413e-8147-457d-a09e-f84b5e046a47"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "74d13e90-60b3-496c-8bf7-d86f17e8e70d", "value": "Macana"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3045b96a-1f5e-44dc-81a9-64dc9799d431">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "1a49f025-e5a0-4bdc-a70a-86bbd1e65967", "value": "Guane"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1ae4f598-40bd-4a27-8e69-87edbe83685c">
+    <dcterms:identifier xml:lang="en">{"id": "7d31a888-3f40-43a9-a64b-329d4c6b36b1", "value": "http://localhost:8000/1ae4f598-40bd-4a27-8e69-87edbe83685c"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "52be3c55-f89d-487e-a9a8-b68251882c84", "value": "Jaru"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a22bf712-2597-49e7-8460-337d4b8d75fe">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "6332ccbb-3c9b-4673-b269-79c6373e5bca", "value": "Barlovento"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/476ecd1e-eb87-4606-8bf5-79fdb7352680">
+    <skos:prefLabel xml:lang="en">{"id": "73d1051a-1692-4af0-b22e-0daf34d28eec", "value": "Upper Magdalena"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/b15067a3-36c4-4546-9d5e-931e69c31efc">
+    <dcterms:identifier xml:lang="en">{"id": "2cebae85-85a6-4858-8e6d-3034e85cc496", "value": "http://localhost:8000/b15067a3-36c4-4546-9d5e-931e69c31efc"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "3ebfcf1d-63c3-4564-b588-4f39a52367e1", "value": "Malib\u00fa"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e0298ad5-2f7c-4c5f-8e38-7111daec71d8">
+    <skos:prefLabel xml:lang="en">{"id": "50f4510f-d2a5-4bb5-b086-890cc7dcfbb4", "value": "Hornoid"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3305c42b-3eae-4fc9-8dd6-2f13438b459e">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "858515ee-7ba6-4597-9fba-601ca5109527", "value": "Lache"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/5ab62fc9-43b7-4930-886e-5f36d671129a">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "24843667-9d46-45a3-b88e-70b79f4916e4", "value": "Black"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/2116cf22-dfbb-4c49-bd4f-dd11eb8769ad">
+    <skos:prefLabel xml:lang="en">{"id": "7e24a9fe-5df1-44f9-9c27-b215388b2b44", "value": "Malambo"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/378aaa48-6dd9-4215-b3c8-cd7381b8860b">
+    <skos:prefLabel xml:lang="en">{"id": "25421202-6f11-4529-8345-8d1a3c55ceac", "value": "Sikuani"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "1377984a-7553-4587-85aa-b74afe0c2fe3", "value": "http://localhost:8000/378aaa48-6dd9-4215-b3c8-cd7381b8860b"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/1259359e-dbdf-4338-8e1b-e9b83b4c5e23">
+    <skos:prefLabel xml:lang="en">{"id": "205f3fc8-ec6b-4e99-a700-a15ddff96981", "value": "Tinajas"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/27e18dc0-4c54-46e5-a6bf-6c36d79d8c67">
+    <dcterms:identifier xml:lang="en">{"id": "fef1f1a9-6472-458d-8a10-da60c92cc1fe", "value": "http://localhost:8000/27e18dc0-4c54-46e5-a6bf-6c36d79d8c67"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "ec6a492c-7868-41da-894e-ba3bd3fdab0d", "value": "Sarac\u00e1"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/c5015ef5-73b4-4520-b996-b7d9d6bcc14c">
+    <skos:prefLabel xml:lang="en">{"id": "13e9b260-184a-4c50-8fca-0a0e4ee13eb6", "value": "Loma"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/3e7c3efd-5c01-47d4-91ba-9ac159869c70">
+    <skos:prefLabel xml:lang="en">{"id": "f7374fde-2c44-4311-8376-9250d57db967", "value": "Umbu"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "1dcbb869-e4de-4d43-b3b3-2f6d35004fa6", "value": "http://localhost:8000/3e7c3efd-5c01-47d4-91ba-9ac159869c70"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/55954b18-716b-4090-8b5c-440fa4f56959">
+    <skos:prefLabel xml:lang="en">{"id": "46d73eb7-f089-4f2c-903f-12caa72d6576", "value": "Bacabal"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <dcterms:identifier xml:lang="en">{"id": "9ca96031-80a9-4957-a075-b785f15ddc23", "value": "http://localhost:8000/55954b18-716b-4090-8b5c-440fa4f56959"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a7d2d6b1-da31-4e3a-9f6b-229f095c9c82">
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+    <skos:prefLabel xml:lang="en">{"id": "4f475f53-ae1d-4efa-9c6e-22df1d44c4e6", "value": "Quimbaya"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7fa50982-1a23-48fe-a4e2-9241ff7831ee">
+    <skos:prefLabel xml:lang="en">{"id": "724e25d4-b54c-43d3-b16f-ad944fac3314", "value": "Portacelli"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "046d030f-b850-4a3c-a236-41ea1c087b13", "value": "http://localhost:8000/7fa50982-1a23-48fe-a4e2-9241ff7831ee"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/35fc67c2-692c-4be5-b811-2bdcd3cb6f97"/>
+  </skos:Concept>
+</rdf:RDF>

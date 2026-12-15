@@ -1,0 +1,2190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#">
+  <skos:Collection rdf:about="http://localhost:8000/6137a3cc-3c13-48b3-83c6-5ec98b979e3c">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c02e7f36-3139-455d-b687-bca539af0777"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fac07e9b-db7e-4be2-a407-32764156ad5a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ef8dd108-466f-4825-a9aa-4c51f36e17b8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b24b232c-82c0-4001-9b42-f7cd78413589"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5a40b11a-5c22-4ea7-ba1d-431ce766a465"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/801f2f45-b36b-4edf-838c-2edb86e1b7f3"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "e02b657e-ccd3-48ea-9ec3-d3f51d260ac9", "value": "Heritage Location Orientation"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1d60016e-8563-4721-acac-ecd85b652ddd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4b6d9b1b-445e-4333-876e-da9d5de6628f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bb5ea6b6-5855-46cb-b931-9876eb629834"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/34d6e239-33cb-439d-a5f1-e2c9e592af20"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2e182713-3e23-4248-be49-fc6fc7ca9f16"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c5c3aa40-7629-4a17-8d73-b275f872fb41"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1d909e2f-3cd5-41a1-82e2-7b09029feaa2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8312c516-8000-404b-8c91-c98b4f6bf9bc"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/b18585d1-e552-48b9-9d99-51b492062826">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8c96f1f4-c412-4a5e-bc4f-6659c3fe0c8f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1b835179-c744-4c00-b4e1-2118f7412eb1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6a6c3109-7065-4561-a557-7666efa975d4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b89d1f73-72c9-4dd6-bfae-cae5fbcb7eb5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/df728f22-aade-49ed-8cee-e9b8690ba7ac"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/39317904-37de-45e9-b9e9-6f514ea98515"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/62c9a52f-4f86-4b46-99e1-de4ac2d480eb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1d135212-123b-4f2a-912e-69897f84d541"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5b63cc13-ddf0-49aa-a448-198b6ee61e13"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8498a7ae-7357-4e84-9be7-c5382df3b5a3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e7ff6738-7976-45d0-8767-bf539c6984cc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/efa7a203-41fb-4da6-abe3-fc70af057ea7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1219a65b-0989-44e6-8b8b-5dae339d7c29"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "653abcf5-1fd4-465d-ae06-b07cd5911772", "value": "Artefact Category"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6a4d2726-4f7a-49cc-8cf9-e0261960a2f9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4a6fe7a1-81e0-4aa1-8881-6e62e0cccf48"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/418b4ba6-e419-438a-b45e-94d10e17b5f9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/65e86a3b-1b4e-4bef-8dc4-09f2b9d0dc04"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b8c9c837-87fe-45c4-9029-f7385e8ae173"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/089ed77e-c93b-4463-882c-c7ab0172038c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c523ec0d-44ac-4ac8-8417-f03c45de4022"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7e23f90f-bb07-4b7a-92bf-6429ab4374cc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ea0a02da-d3ca-4d66-befc-264e2b72f0fb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/29c63acd-2843-4502-ad58-87e4ba6db7c7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cc05151a-a950-478d-b68a-d90ef69378e0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9e2d253c-5097-46e6-be1a-393dc50437fd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a6abd292-bcdc-4c4f-b775-54dfee02cdda"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dd6361bb-ca45-45fd-a7cf-cc4f597f2ff4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7176bb80-0f2d-493f-ad18-68401372ad79"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6735376f-5881-47fd-b502-9bc35d3a2b80"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/58bc5aa6-8064-4e32-bd13-1a831cbe4f2f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0e085bad-c60a-4ffd-bd09-080233cdd504"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/92a4ab50-f81f-4d02-bece-d44a8c83884e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f96ae70f-df0d-4901-a32e-eb2356e67a76"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/44713238-2586-4973-a768-a266894e4e59"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e6ce4b35-948d-4357-9169-2c317aab91ef"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/46a5cbfe-deea-4cbf-8c86-963b47f5d569"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f88186fb-8754-4bd1-b435-a61627a4f3e1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/427ce1af-d3a5-4d6b-a999-1a177f53f656"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1d33d47b-48f6-4bb8-9ddf-174e3e6110a4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8cbe3a7a-3689-41bf-a858-5de8682e162e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d279737b-d267-471d-a652-2e50c7b4653b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f3818461-2b1a-464c-8d98-20bfdd507d9c"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/5305923f-3a0a-4a9b-b0d2-a25efc67236d">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bbb2f602-bd1a-4767-afe1-9482a183628c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f6eb6d7d-ed0c-44f5-8188-b5a8080303a9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/13767457-1249-40ab-a08a-f92a8ec68fed"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/88975961-6c7b-4525-a09c-c1456bb4e61d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3a49022c-7d2c-4f4a-b6eb-4017a05d5eed"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/131520e8-2c73-4d49-910a-8adb7a0c333a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d5940865-04d0-4678-853d-c452627faef9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dc463c24-1395-4a59-b688-0fbdf626abe3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/42244067-72ea-43c8-b52d-59a0774c70fd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6f50f209-5d9b-4723-8eca-0f755f87597d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/eefc9069-6611-4a0b-b9c2-131199d45614"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/17b5edad-37f1-455c-90a2-26dcbe72fa6b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/51edaec1-aba8-4d5d-a729-c4083a5da0ba"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b537ab6c-be44-4616-befa-694c488a97c9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fb1bf355-7641-4f01-90fd-2e1d5fa45012"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3ec0de65-9591-492f-b197-6cccab782b40"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3b9f084e-6f1d-4b14-98f2-38478f0e7be2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/44f7c19c-0978-40fe-a3fa-49b5518c7e37"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d88b7fcb-020a-4ef9-9460-7cab932a0a14"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e403597a-6e3e-4d90-9f0d-da36ffc511bc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/314e7baa-f9d1-4b94-b519-236bd980e3ac"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0fd511b5-6b89-45cb-a5e8-3badf29be708"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/333d516c-8063-4495-a2cf-dbce80d208eb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/99645b6f-1943-4932-8155-aef49e73f5e2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9d36b21c-9576-4d75-b290-0893eb60d7a5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/aed72ec5-8321-49b8-928f-5d00ca14cebe"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/29fe8514-e03f-4801-964f-eb54e3f58add"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/451d416c-08ec-4eb7-8092-40f574760d6d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5b98ec0f-5a81-46d6-b962-84ad69b52380"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/820a818c-f5a4-4721-a09e-fbfac998d80a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7890f378-ed25-4f52-b579-b2ff415e78fa"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/19462f3a-9953-4495-a4c0-fde32df16a70"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bb1f5bc5-1c0b-4456-b09a-c6a6258e6d8a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2bea1b2b-1948-435d-a66c-4ce56961144b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/32af5e96-4038-4b3d-b716-10f8d4c48825"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2569b6d2-613b-4775-a885-d8b11d1780e2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1c970d21-d580-45c2-8b67-b81fdfb91ef7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/94266562-0f28-48a0-b60e-b8f6908fc156"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/32d6728f-15fc-4ded-a1fb-f4f41a723acc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9ac1febf-ae70-4d6b-9bd4-935bf78fc940"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "0cfd7ffc-a34d-446b-ba88-71bdb260793a", "value": "Component Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f76f82bc-2894-4635-b72c-69a16b73b6ec"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/21825333-f480-4d85-a813-1f6da29c272a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e2c74e4b-dc67-4abc-a81d-16f3c1b515c7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/03eb95a6-5deb-4a3b-aa0b-f5693e2fa57e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fd3f8123-c00d-4072-93b3-97063cb6f0bb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8ca5e7e2-1707-447d-89a1-60defdf81829"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/60f6d2be-3366-4450-868f-e911caa0a818"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d21c4832-f827-491b-85b4-cad63f3757dd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3cac5c61-1b52-443d-a3c8-b85e98910181"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dedb03ff-8cfe-4082-bff7-3ad0268f1398"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b3307c51-93da-41c1-82ba-a7af402dc37e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c97be0bf-7818-44a9-91e5-e43b6e472b8b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/83ab46e2-f58f-4a3e-9059-105bb985785e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/499977f5-1cd2-4d69-a1aa-85ab609f3855"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1638263b-dd4c-4863-8a60-942955afaef6"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/ba574369-087c-472d-ac4b-0c087a1ef759">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8a8c07b2-cae7-4ddd-8ce5-9c068e66194c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/513c2062-cf8b-4a1b-8e47-23a4ecc7805d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3024530f-d5a7-49b6-8388-c97b2671f555"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7e924c88-da29-4a4d-a742-c6d9eba25762"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f1eb1895-423b-4caf-8c72-d634a47631eb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fddc1518-25df-44d3-a329-4121ec4b493b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/46951c6b-0d26-4498-9963-0dc52a91d12a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2cb4d9bd-7042-4ac3-b315-cf35b18ad1c5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a6807243-a6fb-41b7-9c33-442a68bc8257"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3f063ab3-3437-4af0-83f0-d4cf4758b801"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fc7a12c0-2726-4657-807e-b6537b1c39e3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a91a3f65-bc27-472d-9114-a44d271bb5dc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5043e038-8dfa-4125-912b-054bd70afd05"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "e401054f-3057-45b2-815b-13b477684318", "value": "Administrative Division Type"}</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/b4b6c1d5-6662-45e2-9e39-268d3160679f">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5b3c4e4e-afe5-49f4-b15f-ca61c079c4f6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2c76413e-8147-457d-a09e-f84b5e046a47"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b6be1df2-e32c-4ef4-8ef9-674606417abc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1259359e-dbdf-4338-8e1b-e9b83b4c5e23"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1ae4f598-40bd-4a27-8e69-87edbe83685c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/547f936b-2ae2-49d9-a963-0b4963e18bc4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/78d7468a-6863-482e-8992-5ef0a9d1aed3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/77d7213a-c2c3-4608-8138-baa20860ae73"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c87035b8-2620-4859-bad0-688ac4dfed4c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/991c398c-00f4-4286-ac8e-4072f3e6c7cf"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/133d0012-f28f-4e4a-8ed6-19c7ea09351c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a7d2d6b1-da31-4e3a-9f6b-229f095c9c82"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3e7c3efd-5c01-47d4-91ba-9ac159869c70"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6cda1f22-7265-4a49-b340-5f3166b62011"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a22bf712-2597-49e7-8460-337d4b8d75fe"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4ae3d31c-245e-4928-adb2-8132fc60d2e7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/137e17ec-8dbe-4fe5-b2b4-220b1e8c412d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7e19ce7c-bc70-4614-87f8-b4282fb2acf9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f38b741d-6a4c-44bb-b676-4785b1746463"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/aa4e35ca-eaea-48c0-a9c0-b576598c51f8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/995344b8-9e1d-4a1a-a5a7-0ee7f54320da"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d33ceb49-a1fc-440a-b479-4c1921252afe"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c5015ef5-73b4-4520-b996-b7d9d6bcc14c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0c2ab347-3aff-450d-a31c-e09d4c8cf81e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e98c8ab9-1037-4732-a44c-d7659fa8f2b3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/476ecd1e-eb87-4606-8bf5-79fdb7352680"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/68714322-077c-4715-8697-e376dbf048f8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2116cf22-dfbb-4c49-bd4f-dd11eb8769ad"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/83de83d0-07fe-4905-9c73-6fb3ee99e1c8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7fa50982-1a23-48fe-a4e2-9241ff7831ee"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b15067a3-36c4-4546-9d5e-931e69c31efc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5b8ebfaa-d0c7-4b79-827e-bb3253e2411f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9ce001d6-7ad7-47c4-90e0-3f98dcbf2db3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2cb8ac91-5e98-4fb5-8f4e-1c01cbbb4670"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/11a1f339-d37a-4ffb-88b1-b590be99c9ca"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5ab62fc9-43b7-4930-886e-5f36d671129a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/794b741e-e49a-4785-bd6e-ddc4dfe3691e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9a3bd39a-b733-4b73-ad41-b06275815305"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6bcd7607-a664-477a-b626-33b9d61c6190"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ea239940-7b25-4e81-88a4-d1a2077eadc8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/46d14bf9-1ef5-485c-9bd3-50d4381e7fcd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/98e84a3e-6b52-4007-9e69-00826170c61b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b967f72e-6cbc-48b8-852d-86168c738d38"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/42c8bf14-4647-49f9-a813-75f8fa616291"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/55954b18-716b-4090-8b5c-440fa4f56959"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e886b808-39a8-4319-8f0b-3e5c8bb9561d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4065b72f-f840-4c90-a83f-05fa27f7603d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3305c42b-3eae-4fc9-8dd6-2f13438b459e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/57ee8c64-03a9-4b8f-bc43-53f9f14ce5ba"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fedb1de5-4b80-4193-a333-9697750853af"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/def95676-c3ab-4c80-ba8b-c3a3494d275a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/727117bf-27b7-4fe3-bdfa-053ffc746d84"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e0298ad5-2f7c-4c5f-8e38-7111daec71d8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3045b96a-1f5e-44dc-81a9-64dc9799d431"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/27e18dc0-4c54-46e5-a6bf-6c36d79d8c67"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4c290e27-afab-41a1-995c-af3efcde9bfb"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "20029776-cc7b-4b97-a2d3-1843d2d79fcd", "value": "Cultural Affiliation"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/73698062-ba23-40a0-8fd9-79da381d689d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/692f4f12-0863-4641-b47b-222f6e06ab83"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0732303d-1aeb-472f-a7aa-d6a3433ea022"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6deba74b-b8b0-4b97-a574-4c2b5bafa3a2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7873932a-69f3-49f1-988a-a045c6f4ca1d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9fb9b7c1-206b-4267-aefa-da675ec57725"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/958500b0-21f9-49d2-a23a-d319f1bc5faf"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/be04da91-3ec6-49dd-b08d-4128178a402d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/302b0f8f-8c38-4424-a8da-69d37b9a70f8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bfe4c367-d053-4244-9b18-908fccf0e0f4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f89de7eb-072a-4348-bf48-3a24aad23887"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/98241213-85a5-4d03-bf79-bad5231c9b94"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7a7ff7c7-c365-4a95-a21d-80963c1eb3c0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0ee1d96b-a8fa-43fe-86b3-e61d0691152e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e03982ff-28de-40ce-b6a3-2e5f7fe47d0d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/61bd1952-e110-48dc-b2e7-1b3d07500692"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/aa856a20-df4c-4f5e-ad5f-44a51f88bd0f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/378aaa48-6dd9-4215-b3c8-cd7381b8860b"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/28c5c9bf-b074-4c39-8522-e453ee03972b">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/94274018-7eb9-4f2e-a4f5-276e5fada470"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bf0d84d2-68a4-4862-9642-a0a768de8d0c"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "b9458018-4368-46aa-98e6-57b0f695ef07", "value": "Topography"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/11f04863-3b3d-4bd0-afc0-8728ab8d4d66"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9cfd747c-e820-42e8-a9bf-538d7b9d6485"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/85f52e59-7cd5-4a04-974c-1472a4e668f5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/20d5af98-c927-49b5-8cdd-3a08af67d255"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/21398d4b-3f84-480d-b868-044e528fcc87"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6b9b975e-7b2b-4fe0-b4b5-421b79e85ca2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/de6220da-c790-454b-90bd-250e4f3a32db"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4544634d-813d-4a48-a268-1b1b3324ec5e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e4766347-8de7-430b-9124-a99f7bdc93d6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8fb81d32-8223-4d28-a48f-4de2421a9017"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/26a93946-a28f-4625-a4ae-0ff507748230"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3a95343b-676c-4aee-8f6a-193d387fb932"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8449f1f2-2ae8-46fe-b11b-994f12684650"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/74e43ff2-0ce3-4b6f-be60-17ef8c5cde66"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/13657039-d031-4bd1-a80f-e1de04e16a54"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/aae3e7c3-d458-446f-a4d6-b1eaf9a8f1b2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8187539d-7ed8-4afe-be00-f102d3820432"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a02a6115-c088-4349-8e84-a15d4a01d9a2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/23a0b586-4701-4809-859e-09a700eaeb54"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7b52a253-120c-44b6-9e9c-cd29d788a4bc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7a20033d-0bc7-4c41-b0bf-f209807d62fd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/66c0eae2-8f8b-4ce1-a51a-81c146e6cab6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0efa0f44-534d-43c9-b46e-fba2ca6e658d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/33058121-3bbc-4b59-b57c-32c6e4276ad4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/60978e34-6f43-4a5d-9479-80b99be9454b"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/951cb4c1-8901-46c5-889a-b50653536257">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/382acd93-ef65-420e-8abe-810e0e1960bc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4dcb28a1-0976-4038-b2ca-a59a4b702ce9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/12982c90-2b00-4578-83bb-eb78b010ad32"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ffa3ee46-8ccc-4eea-a9ff-0fe216087bdd"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "b96033b3-c883-41e1-8200-dca87032b75f", "value": "Reliability"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/63fe0bfb-1ee5-4a68-89ba-5f4e0b16d6b5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c7d62de5-82b9-4979-bc17-6c9027ae51a1"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/b9b2ae0a-78c7-4b65-9a9f-ed19b1705a62">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6db67ea2-88e8-4ae8-8e19-dea778b92098"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5bfc7cf5-d46c-4b68-b721-1bb279965b76"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b223a0f1-c323-4381-b682-008f087934f7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6bb6e73a-866d-4560-a68e-865e69696703"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "7b063933-5641-4261-a4e7-66f6e4a0b198", "value": "Component Material"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6f7482ba-a56e-4733-835b-b1dceaff53b3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b9cb44ce-e6ff-4434-bd56-4ad2752c7314"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fba25556-a825-4c2d-b5e2-c7330a30f064"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/72ec6134-d6cf-480e-88ad-722e56c47246"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ac76f988-973d-4c13-8aa3-97b90e96e11a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/431a000c-9a8d-4704-8fff-5943590d0f6c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ddcd7f3e-649d-407f-a6c2-4f2f125b9036"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9273b140-afe9-4f26-ad10-d856a2b492ae"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1a5a8fde-8383-4ffc-98cb-e61bdbc46f5d"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/dbdc0006-b72e-47c4-b09d-a8834279f33b">
+    <skos:prefLabel xml:lang="en">{"id": "440d1001-3797-46e6-812a-66c6c790d01f", "value": "Measurement Unit"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/de7e852a-4cdb-40d7-9ba6-87c3c4d451bf"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a042ba7d-9ad0-411d-9d1e-c1d37b95672b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c387d4db-40ba-47b4-bf77-dbd051287358"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f4b8fc10-6a8d-4bd9-80ff-a147fe34280c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/00b07612-8021-4560-831b-b87fd15bfef9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8b26f5ce-5ef3-4bd5-8132-7e4a51493f14"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/49a7cf28-1310-4d12-821f-521bb701e5cd">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a4853b3b-b404-4d35-9b04-29d22281bbc4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c21a82aa-daa7-4bfe-84bf-de8cad10dec6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f512c7c8-42bf-4cc3-b725-0dca36e68870"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "699dafb7-c356-42bf-8ba0-7a2c006ab749", "value": "Heritage Location Function Certainty"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/05a8a88e-1862-4ebc-aab8-3ba569155fb7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/226a5592-bd34-4c29-a869-a298f1e1151e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c94079dc-1c84-4251-b74a-a961b37754d7"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/76975ada-839f-4eb2-a885-97760d479577">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/455d6a01-ffd3-407a-a696-bc17dd8a23d5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/769b6102-9043-4572-a746-daf11194579e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b88eb06d-d552-46b1-8997-462919b5f11b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/67158da6-39b6-4a5d-910a-80384d17802a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/22071389-3159-4914-bb40-7659f8c9599b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ed92e392-370b-4c3e-bd20-0bc2ad4870ae"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/94ce284b-9913-42b7-bb8b-3b63223c26c6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1bbd9c25-da23-4c1d-ace6-af904c1b251a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/72021be0-c896-46de-88ad-5c5d0c019f05"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6c08e9e4-a380-4270-a2c3-fb5f2099fa97"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a34bb04d-ee06-49bd-ac97-ce3f9c4df97b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/086503b8-457e-461c-8aa4-fc7407d51744"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c6df7bb6-fcbd-4700-baf8-a14b7d4a3332"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c5cf73f0-aa24-4879-ad17-05e710c744ce"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/39c69fbf-33a3-4c4c-ac6f-96a6939ad4ba"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/53047f67-7368-4cb2-8935-cd30e0ab946d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/de1e2f51-ed07-47c0-a59b-3c804b6ee471"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f0d80802-18a3-4e3d-aece-d597fd85c9c3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/582ab3ad-1147-4738-854a-9080bd71e3e5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/56e77889-9805-4e10-a833-567990b32082"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/13e2659a-0b0e-401c-89db-9b542dd6c4e4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/809afbe2-faeb-4008-88d6-f6aa70a4ce90"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f995d2b3-305a-4cda-9f2c-9fbb8776e484"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ef519789-022d-498b-8f19-216cdda3db15"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "873cd814-fcca-4ca8-9bca-38b2af67a41d", "value": "Threat Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b0d80f1f-7370-49d8-936d-1b69bcf6d372"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/78f7812d-ec23-4a04-bc61-d055adacbd08"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b946b820-dd7e-4f7a-8a78-5fc1a77d5e12"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/108ffbf2-e655-4f08-8db6-6ffc9808fe0b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5c4139aa-b933-4923-afb3-414613ae1361"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0e181cd4-8ef3-41ce-be15-a325d21794a7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4f92030e-b813-482e-8dc8-86acbf1d2452"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/61eb014f-c45c-4ec9-b2c3-096162b07c38"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/fc1022d8-601d-49a4-9ebd-3b6073cd95e2">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/973fa7c3-dd8f-481a-a954-2a109309e1be"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "a0961610-4e65-4a3b-aab1-cd57d884dd4c", "value": "Disturbance Cause"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e31297f9-0a92-4d04-b1f8-527f2ad2146a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/04e4b477-6fb2-43c4-9ecf-4be8f7a0561f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/90832fa1-cf62-41ad-9a90-bc3e55373d9a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/db826e8a-af7e-438c-b31e-775be366895b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/29577d99-ec35-4747-8931-c0584c085958"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4598db68-32d6-4b6f-98bb-e9755ccdcb53"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f51d9821-d0e7-4704-9cb1-00c2b0753dea"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e79fecb6-183b-42e7-851f-b51e65af5133"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c41bd13f-7625-46b1-a70a-f39b27da3530"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6bf1eceb-f5e2-4f6f-8776-191de5ab22a8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/878af66e-7a5a-4c6b-8291-858bcda415b3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5c430c4f-3151-4ceb-9cd4-45b728c5d667"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/de6d8d48-a820-4ff4-9f14-494525a4e90d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/62d2dc38-6fad-46e9-81d7-198e6af25ab6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/82225a4a-8963-4723-afbd-eb9a0ab474fe"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/28444299-a341-40ba-9e30-6aab2882883f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/36ebdde8-bcdb-4a3c-9902-6da5097df8de"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/81479d30-a796-4528-a4c8-c32f00a276eb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/52a61ea2-8f2c-42c1-81fc-db6386252323"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e9450abf-90be-4415-ad4e-ba232b6001b3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d9a700ff-59f3-47da-a38f-75da26adfe06"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/466c489c-1581-4d3c-b994-696d44ceeaf3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1a427d02-fe41-45e4-8c51-283995cfa8ac"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5dea9b57-f2ab-43d5-92b7-c009855e75e4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a0d7638b-66a9-48b5-8a67-13e00c52a9b4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5d6d894a-d6cb-4f2b-98b1-a229915b4716"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/efcb8a3d-939a-4ba4-a9a9-4baf5197cc6a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cb8a9a15-bafa-4c61-8908-d09b1b48df8a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6393abfc-f666-410c-adfd-5a5d34eb4b7b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ef99dcae-ba67-4c96-b7cb-078479c6355b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f1d44b28-ff37-40d2-8763-1bbceed08576"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c3dc4d53-e203-4dc4-8a17-92564284d075"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bebae4f5-fe07-466e-8ae5-9d34fdb38d4c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e92e0eba-8de4-4f0f-8233-e0ef042038d0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6f696ed4-468b-4453-9a18-a8b59e8f4347"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3c350f2c-fc97-4390-910f-79a10f74b2a7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3779d93c-4dee-4051-a7ef-20fbf0539693"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/78789471-f058-4508-9bd6-544e7c3b98f2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/898ea125-c60c-4960-99a0-a0e03cae1a4b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/87e5b5e6-842c-4462-aba7-5f9dbcf7c863"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/06a0935b-e87d-4da6-aa19-c23ec3445cd7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8e587ce9-77ed-4dd1-980b-dc839531fc91"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ec9d91a9-54ee-4437-beff-b3a6bb8b896b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5ac2eb57-634a-4912-8bd9-0ec076809bbf"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d0d9c913-694b-4c0e-9ee6-d26778b6fb22"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/89707076-649e-4aaa-9168-dc58467dbe82"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5d4ef55d-0341-48ed-a4eb-6de3755c8f67"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4120e12e-1fc4-4f8e-bf44-f84e9a717e81"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/52c55e7d-9d24-44a2-a207-9b8a32482034">
+    <skos:prefLabel xml:lang="en">{"id": "ebd319d5-3759-4242-8af4-e5ad5aa8baeb", "value": "Analysis Method"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/62fdc3b7-ca09-459e-9050-9bcab6812826"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e4ed7341-c984-4821-804a-7823269c6dd7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9f141a76-36dc-4bef-a010-60e920b7b015"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/5abeb38d-df6a-4ede-a812-90d8b1f370f7">
+    <skos:prefLabel xml:lang="en">{"id": "ad5dd9c9-49d9-4f2f-abea-53d54447623b", "value": "Hydrology Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5926a143-8f99-4b4b-8af0-4da0eb16b4ab"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/eab0ade6-9c6e-4b76-93e3-64fd3c426654"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/005c3398-f089-401d-be03-0d334414d895"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/54f80a45-017a-493f-ab1e-03959c9ae174"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6f22645e-745d-4645-bd05-f2122049209d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0e413dc2-3751-48de-9f41-b6503233906c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2e423951-4e7d-4553-afd8-43d319477d72"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f442e6b0-fb6d-4f65-b2a0-811d017fb7cb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/662696f6-662b-4742-8c87-66ae3560a51e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/12b33e34-05fb-4e9a-9c1e-aa2f80c8c3c9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8a3d63d8-bdee-419a-b04f-3aef99562238"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/407de243-fe35-4a20-bacb-f361542c816e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/97ac95ce-8373-4c8e-8b1b-a279af3671d7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dab6fdb0-ca9f-494f-b83c-04c8d0d6f4cd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0063d8ce-79ff-4c4f-a7b6-21ed405b0ff1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e7c01add-ed61-40ae-8903-b7020c432656"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ba2e86d5-c071-460e-871e-36529257f3ea"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8b5f0c8e-a0f4-485f-8bb4-ecb734d1c360"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/96c04716-768b-4499-a0f2-ee88dabd8a06"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/48f9f080-2c3b-4d10-a968-e2919872eec7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b7a25535-fda7-4d24-9ae2-e43a55467490"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/801131d6-5e67-4ea6-9fed-539673c26a3f">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/91bbe3fa-2b3b-4f01-b514-2c5bdb1b5dcc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cb5837d6-777e-4b0f-bb74-4a8a34291eda"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f007f9dd-069a-467a-88e1-f73e0bb26264"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7c169642-b67c-42de-aa7f-9507ccc9873f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1c82a9a1-7c07-4dbd-ba15-aedbdafda01b"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "a901a5ab-551c-4e4d-9e1c-8449095e0252", "value": "Geometry Extent Certainty"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9342eb9d-d7d9-44cf-9553-f3523b61c571"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/8a93020d-d380-481d-a009-907c6d49e334">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7fb393c7-7e25-4e54-afd3-4d80d61d1d2d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/527eb017-964e-4730-9b6e-5c31b7379793"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bd9ae09b-3247-4585-9ca0-a9cd39e812b7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2d18dac9-de62-4b9c-bfed-bcdea5377f4e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a948d68d-ede0-4945-8a78-2c7f8ceb38ab"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/58191ab9-f6da-49cc-b08a-1280715b1063"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "f16bab97-35cd-4daf-b36e-b07c554749e6", "value": "Heritage Location Name Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1e922b35-6b68-41ef-82e4-d0c361ecfc71"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/817eb1f9-1c19-4561-a39d-62a766b9276c">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8b84ce1f-43cb-43bd-8da9-10c448d5e47b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e9d90e72-3b24-4316-ba6d-87d882283d74"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/954e52c3-ffbf-4bf0-a1b9-46119aa82f6d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3993f473-198d-4906-a6cb-1916e49ef2a4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3c6bcb16-21dd-49cf-b47c-ed779fb5c66d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d2753d8a-0288-431a-bbc5-993cc35a13e9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/80b6371e-a175-4a98-b11c-5a4a211f5c59"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/468b33c5-c06d-456e-9808-1d31fe4978f4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8e174f0a-0bfb-47a9-9d8f-28b5d1cd8e34"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "78122497-9cb5-4fbc-ad95-2b7cf6940a32", "value": "Component Construction Technique"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f9c2c241-72b2-4263-9eba-8f068adfb1ed"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7f123bdf-379e-4313-aa4c-e6f39fd377c5"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/7860db83-ffb3-42c3-a826-6bc13a4ff892">
+    <skos:prefLabel xml:lang="en">{"id": "35a65258-2d41-4f08-a9f9-848ea25cf845", "value": "Calibration Curve"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/db013905-f545-465e-8b21-8d5a3498a541"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1f9d552b-0bf9-424c-96f8-54275faf2284"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2e2c466c-7142-4958-a9ef-c013ae8cba63"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/31915c8e-3146-4fbc-a367-8cb2c46d2fa1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/756a8bab-061e-4337-8a38-02004bb675c6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/860f29e6-cb52-4e38-ab70-23be0fe918d4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c5f09221-056a-487c-b1bc-d869fe1530f2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cb8271ac-a70d-45ee-ad88-0f5bfc30ceea"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/476551c0-8e1b-4f22-96e2-c50a35154b74"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/39ede164-66f8-454b-bfe8-56c3e3de1080">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d215bfec-9aae-4484-a64f-25116dff77a3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e9b0302b-f39b-443e-8a9f-0835e01ecd5c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/26abc035-60e5-484c-8a6f-9a35f23b3627"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "5d613cdc-2f46-4679-a2a1-1f5da6931547", "value": "Information Resource Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b69c3b3a-98cf-4e10-9d5e-bb77ce9ba6e5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/85980781-e1a4-4fa0-9eaf-c60014ab74d6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d163cb4a-43c3-4f46-8609-ec0f14e2f7ee"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d5159034-5595-496e-a946-371fc11b0587"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2629c834-bfb5-44ce-ae0a-6fc89657ed05"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5dc741bb-492b-42b1-88ce-b9d58a332bc6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/567918f0-7b29-4cab-ad9f-9fa546d3c123"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/40374087-4727-4095-9a43-69563441625b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1a09da83-71ac-405f-8597-1bd9a6a6591b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b14f6044-b809-4825-87d0-4b7b6888d269"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/40edc272-2a3d-495a-acd9-90a4a691ec3b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9b4858c8-802e-486d-b300-4a1f8d5a2cbc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/39f8ff51-b31d-43bb-9ff2-ce1dc7e11a9e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/768e643c-7f61-457e-a3a6-cc02e9f0d5ed"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/72024ade-c7f3-49dc-a693-d450f0e8a51c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2e5eac21-c5ee-47cc-a93d-62d5f072e70e"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/161f0e4b-0d09-464e-bdd2-ac3ec95a4c12">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7203827c-2ef0-4ab6-8582-7fa856f237d6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/662429ae-9e18-4103-9ca6-7948ec50d17b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4abb9307-ba85-40e4-b7c3-d8c3ed514f24"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7761441b-7917-4fea-ab31-de9e5203da7a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f5d6dea1-3fbf-45f0-b9ca-6b63c5e1c74d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/790e0d53-5dc3-4083-9e3e-968ca5506f37"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "aeffc375-dc04-4344-a49f-23d0759f8d1c", "value": "Disturbance Effect"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/df6d92dd-39dc-44a3-b0e7-31e37c4ff595"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/729ebb4d-92a3-4583-91af-2ed8603846b7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f5b3ce53-0839-4a36-9092-bbf0c41612b0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d19c5a3d-795a-4e82-bffb-85fd3c7bc3fc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4e9f5f7c-096a-4442-b6b1-ce9d860fc7dc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d57e72c6-5228-43ad-91dd-5135601e9c51"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/85a2f5d8-73b1-4c86-9a32-04042da6ab1e"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/248a3424-cdf7-4a03-bdaf-14a6d123429c">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d0f7441e-69b5-47ab-bcf5-244e190bb3d8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5610849d-8a00-426e-ac52-d5320db055b5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/79bc9aa4-5fd5-4d71-8df8-f830a73a1ec8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f64a9928-f6e6-4759-afbd-5cbd7cf5b0f4"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "c023ab1d-aba2-4da0-a11f-293955a2e6a1", "value": "Previous Research Activities"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fa9b332c-923c-4490-9d44-ae8511a8c2ce"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ec9aac4d-0580-4bf2-b40d-845f634f6ea9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8456d6ca-c659-4937-98bf-9afeee37b694"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/988f8e83-6307-4223-b589-dfe4948eb9dc"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/744cf7c7-07c3-401d-9311-697012d9294a">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/70ae9aba-3170-4cf3-9f95-0b678ef4c1ff"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0b08ef61-4690-45dc-8bc2-8f1518925c2c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1004f6bf-b534-40ea-9899-d1ce06579a20"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c640c0ac-cec0-4b51-b65f-435f1d4885f8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9b4954d7-0489-4439-92ff-9efd13c345ee"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/59f76b85-208e-4155-8ad8-3462525cdee5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cec85f26-d10a-4eee-8651-90b7ff91258b"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "1640144c-9306-4b63-9a45-b61b59a05278", "value": "Recommendation Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4895348e-0db6-4d04-8168-75000e2cf10c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cdfeeaea-5ce7-4e52-9750-9dfd0ed6d635"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9d7e69e3-563b-4405-996b-bd222fd9bf04"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bab63e3d-d7eb-46a5-908f-b97e237fecb2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a938d9aa-0645-499e-88a6-21162f6c50c8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a591c7f1-8a45-463a-9683-e507a7fedf9f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7894ad6b-271e-4b06-a9ce-009e63c3af41"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f82de7ec-c3b6-45ac-99c0-e6618b3e3fba"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f93516fd-f6ae-46ed-9f0a-c5be54a7310c"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/4c471ed3-c193-41d4-ab85-b4f6d7a734f8">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b646c112-3fab-4465-8139-2613081dd714"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7592548e-889e-42f0-b402-a9921a16b298"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cd997ed9-0d0e-4f0c-8334-0971fb463a37"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a2b8a6ea-5478-4f11-ab77-ba522749949b"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "f5c0f014-30a1-4a59-a9ed-baaaeccfc30e", "value": "Feature Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e9574d34-cf84-4bfc-8ee5-69ceb0578bdd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/717900ac-41ed-497e-b4ec-6498b7ec9e4b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6b60899d-b66e-4b3d-9623-0386f105b25e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2ed42878-2d1a-4b12-bb30-f205dd26f1fa"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/aa3e6c3b-2f8b-4737-b339-e548f4012d07"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b3c0c8bd-caec-4444-962e-bfa6f2bd1718"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/01a3b2b1-318f-4f94-beed-d41d9ef9ba2e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7775f139-41f3-4f59-8953-f632696f3bd4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d36b0149-3662-4e0a-8ac0-ade62a9bd794"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9c476426-02eb-4e23-9ca4-e2e8b7a69832"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/842e7425-cbe5-4589-8164-57c65c118caa"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/edb63743-2798-4e2e-8ad6-5aa1a4c74e65"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7173da0b-4d84-40d8-81d1-b7d152b8d464"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d1f0df4d-cf22-498d-8dd0-d5fb3c99ec79"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5c3308b1-71d3-4795-aa1c-e417f9cdad97"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4349a6da-63c9-4f20-8ef5-d7981a8bea08"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/025bbf65-f286-4556-910d-9cd40f21d194"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/95407d30-fab6-4ad8-8ca7-1113c6569d8b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/951674cc-e3e6-4889-9449-24fb5a53d3c8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7a9f3825-3b95-409e-9d87-c3ca398589cc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1aac70a3-7979-40b7-b201-6f0defff8d2f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ad4ca4e0-028e-481b-bad3-93b5ed576def"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7a52d569-3406-4476-b678-514ebc851ccb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e8b0e6b0-5ec1-48c9-ac21-f2a941e81ab6"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e9e947fe-44c9-45a8-a22d-276ab03a2940"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8f50f95f-3b7d-473a-a0bb-7345d644e688"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/35898d0d-eb61-4139-9b1e-c2b39928cba1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f2aae49f-4e7c-455f-a80d-e95f9cc9388d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/366a0b8b-372a-40f4-a45e-2c8b2f5ec72d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/eba7e6fc-0258-4aec-a9a5-11cb6245bc33"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/7527775b-e66d-4982-a03b-ebdf69ccd21c">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4b7dfdd1-0228-48d2-92c3-8bbbf74a1f78"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a676635b-f532-42ec-9976-180b592f024e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/220f2839-b73a-4ca5-8d30-9b0779d09842"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/09b918f5-260f-4e3b-97d4-8740c3d33c9a"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "9dedf8b0-e8c9-4944-b6dc-a1c3e3716774", "value": "Bedrock Geology"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/16d96bb9-85f4-49c3-84da-a103e10dd181"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d2a0dcf5-bfe0-44d5-9c43-47b9d6ecc50e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/61e8a964-3877-4236-9b09-e75e85b85dc3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c2510b6e-7a60-40c6-9a1a-bf515ab322c8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ad07cc44-0609-4deb-a754-991bdb5afcdb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3f6c0d9e-734c-4549-b7f6-0483226c0b4f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f1650ccb-1d8c-4579-9147-920d4d3d5d5e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6b6cf6e2-c861-440e-9f1b-4af03335b102"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/04b19982-9fd5-4a00-818f-a503fe1ef70d"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/03684e51-3416-4a91-bd8b-4192a9306727">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/927d77c8-6771-4ffc-81c6-57d24635c841"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1be58eee-faa3-447e-9a19-0902aa3a091b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4d4f081a-67f7-41d8-87dc-718f7122a7b2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a9426d85-885d-4e73-b737-d32b1972602b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b6fff1e6-9158-4285-93c9-19e1a2962fc7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/15e20df8-8d59-431c-bbfd-96233ebe4aba"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/df5e515e-6dcc-48d3-bb22-2bcd0a30ed85"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2c63d9c3-910d-40bd-b24f-dd491a5763b2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/247d2257-5b5e-4c37-8cad-faf15f1da47d"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "03f09f59-7395-490d-8293-980037064f3d", "value": "Heritage Location Function"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/afe29f92-29bb-4432-9871-b32782fb71f1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/136c17ac-006c-4bd4-9422-69cd54f6edf7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f167d303-4950-42b4-badd-4d6b7ea35921"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2fcf7c28-94a8-489d-b19b-22cb1faa2af2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bca4a1cd-d924-4e8e-96d2-7acb1f470bc2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a9dbbd52-699a-4301-a443-5ed159a901a0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/689b0df9-741c-4feb-aeb2-08312a0ca365"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/e37b5043-6ffd-4e8c-b475-b3a3c709db6e">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/43abeb05-b078-4b52-9bef-155f5c53dbf4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d957120a-65c4-4dcf-981a-a7f36024efd0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/29fff861-d220-44ed-9c5f-46fecc15ac2a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cba0b24a-8dff-4356-8b65-ab0606afaaee"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/84525b8b-9876-40df-9a3f-5316bc931a10"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dd4cc13a-4633-4df8-8173-4334312efd83"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "1a4f7bec-02f2-4402-a4aa-9fcc796567a3", "value": "Soil Classification"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f64622ae-fb39-4b1c-bcdd-4c4f9c035e4f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6d48cc9f-2e43-48ca-97ab-f559fb828a84"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/68b110b8-e2e9-4664-8d9f-a0afb6a17777"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/435b6d22-61cd-45a4-a068-e0f042ebd1f4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/73a77b24-6e53-4479-b5b6-79d32a57a6b2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/068ebd66-56c5-4af8-9e3c-0b2f25ea881f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9d51c70b-3169-4542-b734-c6bed61e43de"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d6e34658-792c-4c27-bd50-b420ba95f243"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/02ecc2bb-88e9-4151-8d15-553390fe52b3"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d14b3b12-c157-4451-bb0f-0947af6cdc07"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fa770fc7-bdf7-4ee1-9a67-993775648737"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d80966a4-8ffe-45fd-9776-a5a35b887ac7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6407fe92-c42e-4a9e-b569-bf431b80bac1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fa4d3a2f-26a8-4401-a632-a135e1327345"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dedf19a6-cd8c-424a-a64c-8ea09e6818c0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/14d5f00a-ec82-465d-b858-63c59f0b19a1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0a772938-7c4d-4660-bd1a-22865ee24ec9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/94cd5329-3510-450f-a91f-53dae81f49fe"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/358dd766-738c-4117-bbfd-575a513c448f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d26c5356-5a89-4e1e-8d10-9ebf707dde80"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b5c3d07f-e96b-4911-9e34-df0aa6a448e2"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7a2096e7-f4ca-4132-880e-7a85f04507a4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5b00ce58-6862-4cf3-8d61-361cc48e3856"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d924ee54-ce6a-4158-acfd-696942ba0afa"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/36f08b9e-a842-468f-8ad3-a7d58913447c"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/edc3a125-4360-46a3-bea3-cc16ecb29471">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4f96291d-404c-4cde-bfd8-f891fff35c9c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e8be6d63-688e-46ea-af4d-bfccf3f9cdf5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c4402bd7-db88-4576-ac7a-8dd8e62ba055"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0f173357-945d-4306-80f5-4d9bc817a0b7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c9c70930-18ab-443d-84a4-a4cde82d3aba"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/93d54307-65c4-43fc-8751-6cc2a9eb1f7f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7b1d4a38-fc95-4acf-8b7a-2e2e6f7fa31c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a9060091-29c3-4f65-a32a-770f3131c539"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/dc542901-e1ef-46ee-a7d9-0eff9dfc5f53"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1900478c-4d84-40b8-b3ef-04eb893e2126"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "b71d8cae-2a89-49e2-81f9-5d04d286e3e1", "value": "Shape"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/72cebb3e-a1b9-4421-ada1-6c9857fb72b7"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/d6e059f8-18be-46a9-9e9c-73fe0d4d5f3b">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/51166d6a-12b7-4436-8542-848951172ed4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/63c7a595-f616-475c-8bc4-554f0b222fad"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4939c1e2-f35f-421f-9d0e-6362b976ca9f"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "bc675e6f-85a5-49d4-9dcd-f41e4b396200", "value": "Overall Archaeological Certainty"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2caa4096-1c39-49b4-985c-7ff63e6ffac1"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ef01b980-6fe8-4034-99fe-99d6d2109e98"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/9779da1a-4d5a-4601-a074-1e4418b4bdc3">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/28dd4e9f-1e57-416e-a570-d5e430d8d100"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0b52dc44-f680-48c6-add6-97abbf7505a2"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "c515b13e-00af-432d-9615-4e1c803874ca", "value": "Measurement Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0b56df3f-ba6d-4091-8bf8-b2f6403fab72"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c534786f-0cac-405a-abe0-ba4355f3c3a5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/13112ca3-8983-49ef-b3a8-e41a2e9c4fc9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2bf90371-b5d6-4141-9ed7-d1262484e027"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/640f2a19-852a-4849-8e3c-2b6c2e5be6e5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/37030458-45d0-4ed4-8ae0-c4a3e81e82bd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c87c900d-a770-4aa6-8926-bba9ca0ad96d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/62414512-b33e-4f19-917a-99d07b4ec8dc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3b5699b0-1aa3-43f5-97f5-0bb517b6fc40"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/b6079f6b-78c0-459d-af5b-99d06ae4a63d">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c92d1e3b-2816-4b92-9e16-1d58247df149"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "3b6b6798-3169-4b82-9aef-fb7056dc3f2a", "value": "Heritage Location Type Certainty"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f7f08a80-8fa9-426c-9145-b7b0e8dcac57"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2dc84a29-32d9-4cfb-aebe-52f37c5bc9af"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1e1af4af-9463-436f-8320-d3b71ac144b9"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c22fb7a4-5023-4519-8269-72da4477dc0b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9cbf808d-1cb2-4570-9711-4d6c1806121e"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/287d608e-5ad4-4494-a42a-724d95151128">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/751efd3a-9ead-4818-9665-9fbe17804c93"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6ce6d69f-620f-420a-8b55-bb3da8f3b923"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fed3f66f-9469-4e93-98a7-0f47de61c129"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/09a114a3-ab97-4088-b194-b6420e6bd825"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3bb961b5-ed08-45e6-9451-ac261cddf403"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ca74de16-ecaf-4b57-a3a2-5a1f557a0957"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "64b4721b-098c-495d-a1ac-3c044f331d1a", "value": "Level of Protection"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d61d9903-d3de-4670-a6d7-3be6e86f8615"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ca5778d1-66c5-4d59-957e-267d9c0e056e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/57e29b22-ea6c-43b8-8883-f582711eaf79"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/274d0379-2b5b-4b07-813f-c1bcd3e10736">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d49a77e0-f776-4dad-951d-3daa2587dc64"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/82d694b7-5a88-4d44-b5f3-be603fb26f9d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f1bbdd4a-dcc2-4c01-9251-2901b0068e79"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/30ebc2ea-40e0-456b-85fd-f1f786e00068"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4ce05905-96a4-4f51-a1e8-638c50e9e8fe"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "2fdca4c1-5112-44de-bf3a-6c4f43308e69", "value": "Land Cover"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/bba0333b-cd50-4813-950d-8e24031a2b9d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/475a20d7-7a3c-4833-9bf7-10d153daf233"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/014126d7-a6be-4a51-b8eb-821322e98b11"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2a0db311-ff05-4713-b985-01dfc2cf9be7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/a08ab4bd-856a-4969-9100-ea7ce12f14ae"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/68bb4627-e3e3-4479-bccf-7a0e61f9081b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f4aaab68-125a-4b7a-b6f3-4ad7de7fc914"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/759e7ea3-ff15-472d-9b22-3d1545f407bd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/411c5565-1a91-4006-8144-4c0312258a64"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0c1fb16c-6730-46d1-ab40-e7eae7c3c7cc"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/141fd904-9537-43e2-88ae-c4a79b8293a6"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/294e1144-9c23-4ed7-ac0f-8647a3845a2d">
+    <skos:prefLabel xml:lang="en">{"id": "b6969767-bcff-4c44-b626-7d6a234ba02a", "value": "Actor Role Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c06ce227-66e8-40f0-8988-af9fec427f01"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6dd06f52-632a-4f37-8649-d9e1bf824cf8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/eebed5dc-260a-440c-a220-b26bdff379b0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/1e8b23fd-6311-45f9-a214-2168de3cd5a4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ed1a48e6-7bb1-4fb4-9783-9f629ce83376"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4da07b3b-a4f9-4aea-a81c-6ea21bf32343"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e618d326-dee2-4ac4-9659-397146c26f83"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b4ca8754-940a-4c22-8950-7e671cdc33bf"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/0470d1ba-f4ec-449e-996f-22d23448c0dc">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e5d3d964-24f0-4394-abfa-a0aca28b1b3e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9fc51713-48df-403a-bebf-9da814d8f02e"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/353c6bdd-642c-4a30-b144-57506cdfeb62"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/98b0f950-d3bb-4fb4-92d2-cff14de3ae1a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0fd945dd-cb4f-4167-99f0-ce69aadfb707"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b04d5491-adc6-4951-aa46-8f3cb72ed29a"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "96e6ec0c-4385-4989-8da4-96595cdc5034", "value": "Threat probability"}</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/768a01ae-1b37-4bb2-8ec0-9f837b0cbb52">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/83e7ce59-4a56-4763-852b-791654b2eea7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6d479eab-a849-4055-ac13-81300238bdf8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/12afcd0b-d244-4bc2-9a60-bb17b73a8c6b"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "aa1d9e74-f279-463e-8acb-5825aa4b6149", "value": "Overall Morphology"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c657e238-ad70-4129-a5a6-e2d0f5af2e7a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2e1ab9fa-9f4e-4554-afee-d7c00cecf679"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/0904696d-e72c-4d94-91ba-cabec9658c8d">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/4e6f0797-8807-42cf-ba2b-42ebd8639f2d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7faf54d1-111f-45ac-a81e-2085bf67c35f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fb3d47ec-0eca-4986-aa14-2a6b8ebb84c5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/02d06472-07fa-4646-b8a3-d80834bd9e50"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/805d6501-2be7-400f-ad1e-2a6f713e5e71"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/38883f67-e6d9-481b-ac26-87e25e6913af"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/9bd44e16-3a40-43cc-954f-20bfb165508f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/56db4812-0584-4cae-9d1d-8eb739327283"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ce1a690c-30d6-4b0d-a7b8-a5e733cae7a4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/792e7602-df62-47da-bd66-40fc4499c69d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/938ba9a1-cd32-4226-8882-26a57d21f8b5"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5ad5f135-0aac-4da8-8320-eb3624810768"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/66fb5f70-0ac9-47e0-acff-c8227b1bbc88"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "00e2a18b-9f85-4860-8926-be0c7d08e98a", "value": "Land Use"}</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/59e0d2dd-8885-4c34-be86-3857c2116248">
+    <skos:prefLabel xml:lang="en">{"id": "6f3ec00a-cd15-4c9a-a62f-cab8cb9d2280", "value": "Spatial Coordinates Reference System Datum"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/87c4d74f-9861-46c2-8ce3-8673c395d93d"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/f4d90609-6145-4dd9-b917-5b161b25ed1f"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/01ab4ead-9e1c-44b1-9ffd-3b50032ed69a">
+    <skos:prefLabel xml:lang="en">{"id": "632485c0-45df-47d4-b28d-44ea63586141", "value": "Dimension"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/fa93a2ea-2a51-4e97-9475-99da3598a8fb"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3647289d-00d3-4a3e-ae2c-1b43e8e921d4"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/47b9bc88-35d1-4329-97dd-467a5f161baa"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/17fa6547-4cc3-404b-b2c4-f45a4dead4d8"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/25c9fa7d-decc-471d-9f03-790dedb39276"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/e4c6acb9-6fd3-41c6-9d4c-73bf8962aeaf"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2acf22fe-51ae-47c6-a03d-90373b9ce336"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/82bf5952-0aba-47c8-a112-1ff0491f7732"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/37b57bee-ece3-4a9a-a7a5-1d058635f92a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c428bbef-22be-4de8-a00a-6f39c21f639b"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/b27573e2-5abe-4eb9-a902-0eaa0d020680">
+    <skos:prefLabel xml:lang="en">{"id": "679f26ee-9c30-4ac5-b75b-d8d2350c51e4", "value": "Cultural Affiliation Certainty"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2d1c1505-7276-4f99-a256-92bf307530da"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/cd0b70da-3549-4b37-a24a-63fa34a7685b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/ff4761b5-995a-4a78-b6bf-a17d332e3b9a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d07526a5-746b-4c16-9629-7351682e969f"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7746f50d-2d8c-4eb7-9e51-592a09208a6b"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/2cc75aac-b7eb-4fed-bbb8-5e6360d9feac">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/717d9081-e33c-45e7-a6d0-9ed19115265a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/0f901efd-0426-43ce-8ad7-2b4e82c23251"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b828ebdf-8406-4b9f-86f7-d28de84d8c22"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b73322dc-4581-4185-9b30-bca4182af7d7"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3ea42fd9-407a-4e62-ab19-ce40a6e122ee"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2d7e3394-3471-45c1-aedc-9de3057360c2"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "f8bf778d-55d3-47c5-ae56-31397224f4e5", "value": "Land Ownership Type"}</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/c24334a2-8821-4e33-ac30-7ab54bf8ccde">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/232ebf36-a393-49e5-b15a-157a33601889"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/2176dba7-746f-4659-8276-4d0429da39bd"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c6a83752-601a-40a6-9f58-e13c5a36e00b"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/21e5efe2-3d07-4e93-8c85-93d56565f245"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "f400c7be-1c49-4384-8f1a-48b6837a6595", "value": "Period Certainty"}</skos:prefLabel>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/7b334f1a-606f-4ac6-a3ce-7814d3aa8971">
+    <skos:prefLabel xml:lang="en">{"id": "006b0150-7bc6-4b7a-8722-9d27407b6635", "value": "Heritage Location Type"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/79ae8f51-2a83-4701-bc6a-5cae8018303c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/50938f14-d804-463d-afa3-1c9d3c270973"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/c6a3a60f-8c9d-47ca-8a70-06fb01e5ae18"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/e3bbb052-aaf7-4556-a96c-ea9f4ef71a34">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/aa77fbdf-9b45-4a6f-a270-5587c731e6b1"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "cfb1117f-eb13-4981-8e96-40f90d220b40", "value": "Person or Organization Category"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/b7578ad0-5041-4715-bb85-093b64ffaeaf"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/e2e56218-c6fd-40f1-abe4-03798222501f">
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/8b984b19-3656-4d23-b24d-b13a0722f700"/>
+    </skos:member>
+    <skos:prefLabel xml:lang="en">{"id": "9fc061c3-e2fd-48bb-a1bf-c25330d9d048", "value": "Confidence Interval"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7a9e6a4f-cfd6-41b2-8295-f518e08be614"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3a6bdb83-cc0a-413f-8d8b-96f9c915931b"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/3537431b-372a-4e6e-beb8-b5e88af8bae6">
+    <skos:prefLabel xml:lang="en">{"id": "f976a158-9829-42f1-92eb-100fcbdf5307", "value": "Site Location Certainty"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d180cbf8-5fdf-4fe1-93d3-fd7bf64e90c0"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5f9a480f-dd24-4bf1-93df-ec782944576c"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/6ec6bcea-28d2-4b00-90f3-4fe6ce462f67"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/3b28f470-9844-480a-b1e6-4597aec76278"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/7221dd9c-47da-40b6-9383-4492b664d404"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/293f800d-789c-4d5f-ab61-9906f23ceb3f"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/00000000-0000-0000-0000-000000000005">
+    <skos:prefLabel xml:lang="en-us">{"id": "d8c622f6-e786-11e6-905a-475a5eee86f5", "value": "Resource To Resource Relationship Types"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/00000000-0000-0000-0000-000000000007"/>
+    </skos:member>
+  </skos:Collection>
+  <skos:Collection rdf:about="http://localhost:8000/d3d295e4-a40c-4821-b92e-8b057497f267">
+    <skos:prefLabel xml:lang="en">{"id": "ec45b802-e7b0-4bcb-a62d-e60642209981", "value": "Overall Damage Extent"}</skos:prefLabel>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/693af19e-d2d8-42dc-b036-b6fec99e3c01"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/403bb808-f09f-41c5-b7e5-e4a20b8ef432"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/16f893f1-f130-4230-b052-fa990749f466"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/64df2fd7-a8cc-435d-882f-d5ef77903415"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/5a508121-e1fd-43f7-a9cf-2747f3e9f25a"/>
+    </skos:member>
+    <skos:member>
+      <skos:Concept rdf:about="http://localhost:8000/d6dc042b-3ba7-4b6a-b364-c9cc9b03b041"/>
+    </skos:member>
+  </skos:Collection>
+</rdf:RDF>

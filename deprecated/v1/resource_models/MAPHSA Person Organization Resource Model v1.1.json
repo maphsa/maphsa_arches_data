@@ -1,0 +1,779 @@
+{
+    "graph": [
+        {
+            "author": " ",
+            "cards": [
+                {
+                    "active": true,
+                    "cardid": "0040caac-6ae1-483c-8a6c-097a3bc81f4a",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": true,
+                    "name": {
+                        "en": "Country Name"
+                    },
+                    "nodegroup_id": "42ef797f-e3b8-11ef-9e6c-581122d0684f",
+                    "sortorder": null,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "0cf63c05-2674-4ce9-a821-2e9dd124bd92",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": true,
+                    "name": {
+                        "en": "Administrative Division Name"
+                    },
+                    "nodegroup_id": "8ad01d81-d97e-11ef-b1fd-581122d0684f",
+                    "sortorder": 5,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "56028065-d031-4f53-8c1b-7f1f60e19e81",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": true,
+                    "name": {
+                        "en": "Actor Role Type"
+                    },
+                    "nodegroup_id": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "sortorder": 3,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "7a3837ea-eeec-4345-bda7-a3f01d7112ba",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": true,
+                    "name": {
+                        "en": "Person or Organization Category"
+                    },
+                    "nodegroup_id": "af438f8b-d97d-11ef-86cf-581122d0684f",
+                    "sortorder": 1,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "bde64a26-0776-42a7-b653-41731e24af68",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": true,
+                    "name": {
+                        "en": "Name"
+                    },
+                    "nodegroup_id": "98045bb9-d97d-11ef-b249-581122d0684f",
+                    "sortorder": 2,
+                    "visible": true
+                },
+                {
+                    "active": true,
+                    "cardid": "da0d9fb1-dcff-47e5-980a-d9beb5a458cb",
+                    "component_id": "f05e4d3a-53c1-11e8-b0ea-784f435179ea",
+                    "config": null,
+                    "constraints": [],
+                    "cssclass": null,
+                    "description": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "helpenabled": false,
+                    "helptext": {
+                        "en": ""
+                    },
+                    "helptitle": {
+                        "en": ""
+                    },
+                    "instructions": {
+                        "en": ""
+                    },
+                    "is_editable": true,
+                    "name": {
+                        "en": "Address"
+                    },
+                    "nodegroup_id": "7258f5e3-d97e-11ef-ac94-581122d0684f",
+                    "sortorder": 4,
+                    "visible": true
+                }
+            ],
+            "cards_x_nodes_x_widgets": [
+                {
+                    "card_id": "7a3837ea-eeec-4345-bda7-a3f01d7112ba",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Person or Organization Category",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "23804863-255c-44f4-b228-942b417132a7",
+                    "label": {
+                        "en": "Person or Organization Category"
+                    },
+                    "node_id": "af438f8b-d97d-11ef-86cf-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "0cf63c05-2674-4ce9-a821-2e9dd124bd92",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Administrative Division Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "37357d58-a4a6-4f00-aff0-d0139092eb68",
+                    "label": {
+                        "en": "Administrative Division Type"
+                    },
+                    "node_id": "ab02fbce-d97e-11ef-83b5-581122d0684f",
+                    "sortorder": null,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000002"
+                },
+                {
+                    "card_id": "56028065-d031-4f53-8c1b-7f1f60e19e81",
+                    "config": {
+                        "defaultValue": "",
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Actor Role Type",
+                        "options": [],
+                        "placeholder": {
+                            "en": "Select an option"
+                        }
+                    },
+                    "id": "4fa6c35f-feff-4fa4-9147-601cd54e20f4",
+                    "label": {
+                        "en": "Actor Role Type"
+                    },
+                    "node_id": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000012"
+                },
+                {
+                    "card_id": "bde64a26-0776-42a7-b653-41731e24af68",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Name",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "c543e3ed-5aff-4501-bc7f-74e7ad9e8262",
+                    "label": {
+                        "en": "Name"
+                    },
+                    "node_id": "98045bb9-d97d-11ef-b249-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "0040caac-6ae1-483c-8a6c-097a3bc81f4a",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Country Name",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "ed705acb-a3ea-4945-9462-f8a6c854e7ef",
+                    "label": {
+                        "en": "Country Name"
+                    },
+                    "node_id": "42ef797f-e3b8-11ef-9e6c-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "0cf63c05-2674-4ce9-a821-2e9dd124bd92",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Administrative Division Name",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "f473c856-9955-4b1e-97f0-3c3258b74f17",
+                    "label": {
+                        "en": "Administrative Division Name"
+                    },
+                    "node_id": "8ad01d81-d97e-11ef-b1fd-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                },
+                {
+                    "card_id": "da0d9fb1-dcff-47e5-980a-d9beb5a458cb",
+                    "config": {
+                        "defaultValue": {
+                            "en": {
+                                "direction": "ltr",
+                                "value": ""
+                            }
+                        },
+                        "i18n_properties": [
+                            "placeholder"
+                        ],
+                        "label": "Address",
+                        "maxLength": null,
+                        "placeholder": {
+                            "en": "Enter text"
+                        },
+                        "uneditable": false,
+                        "width": "100%"
+                    },
+                    "id": "f85f6958-2a9c-4f7b-8dd3-067f91f979a8",
+                    "label": {
+                        "en": "Address"
+                    },
+                    "node_id": "7258f5e3-d97e-11ef-ac94-581122d0684f",
+                    "sortorder": 0,
+                    "visible": true,
+                    "widget_id": "10000000-0000-0000-0000-000000000001"
+                }
+            ],
+            "color": null,
+            "config": {},
+            "deploymentdate": null,
+            "deploymentfile": null,
+            "description": {
+                "en": ""
+            },
+            "edges": [
+                {
+                    "description": null,
+                    "domainnode_id": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "edgeid": "0988f602-435c-4414-a989-a273b35cc1ce",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "ebe271a5-d97d-11ef-8f3b-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "edgeid": "0e20c4ea-b52c-4e7c-89c8-00f735c9bae2",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "rangenode_id": "38b3f1d6-d97e-11ef-9816-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "22317fa4-d96f-11ef-b4c4-581122d0684f",
+                    "edgeid": "13929435-66c1-4ad3-b3cf-c64a06ed9a93",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "42ef797f-e3b8-11ef-9e6c-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "22317fa4-d96f-11ef-b4c4-581122d0684f",
+                    "edgeid": "1d370a40-5f5c-48cc-860f-fecf45df45e9",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "8ad01d81-d97e-11ef-b1fd-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "22317fa4-d96f-11ef-b4c4-581122d0684f",
+                    "edgeid": "42d043c1-3984-4863-a82d-3916430fdea8",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "cb39e57b-d97d-11ef-8b05-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "8ad01d81-d97e-11ef-b1fd-581122d0684f",
+                    "edgeid": "5524ecaf-c6f9-47f0-a78d-e0573d65f374",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "ab02fbce-d97e-11ef-83b5-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "22317fa4-d96f-11ef-b4c4-581122d0684f",
+                    "edgeid": "604d23b7-1933-4a0c-8693-b50572e35315",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "7258f5e3-d97e-11ef-ac94-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "22317fa4-d96f-11ef-b4c4-581122d0684f",
+                    "edgeid": "6325ccdc-f110-4039-8f0b-5f23a3bb14f1",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "rangenode_id": "98045bb9-d97d-11ef-b249-581122d0684f"
+                },
+                {
+                    "description": null,
+                    "domainnode_id": "22317fa4-d96f-11ef-b4c4-581122d0684f",
+                    "edgeid": "d99b11da-5ffc-49c6-a4c9-8853c1188b2d",
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "name": null,
+                    "ontologyproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "rangenode_id": "af438f8b-d97d-11ef-86cf-581122d0684f"
+                }
+            ],
+            "functions_x_graphs": [],
+            "graphid": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+            "iconclass": "fa fa-user",
+            "is_editable": true,
+            "isresource": true,
+            "jsonldcontext": null,
+            "name": {
+                "en": "MAPHSA Person Organization Resource Model v1.1"
+            },
+            "nodegroups": [
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "42ef797f-e3b8-11ef-9e6c-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "7258f5e3-d97e-11ef-ac94-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "n",
+                    "legacygroupid": null,
+                    "nodegroupid": "8ad01d81-d97e-11ef-b1fd-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "98045bb9-d97d-11ef-b249-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "af438f8b-d97d-11ef-86cf-581122d0684f",
+                    "parentnodegroup_id": null
+                },
+                {
+                    "cardinality": "1",
+                    "legacygroupid": null,
+                    "nodegroupid": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "parentnodegroup_id": null
+                }
+            ],
+            "nodes": [
+                {
+                    "alias": null,
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "semantic",
+                    "description": "",
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": true,
+                    "name": "MAPHSA Person Organization Resource Model v1.1",
+                    "nodegroup_id": null,
+                    "nodeid": "22317fa4-d96f-11ef-b4c4-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+                    "parentproperty": "",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "role_type_date_to",
+                    "config": {
+                        "fuzzy_day_padding": 1,
+                        "fuzzy_month_padding": 1,
+                        "fuzzy_season_padding": 12,
+                        "fuzzy_year_padding": 1,
+                        "multiplier_if_approximate": 1,
+                        "multiplier_if_both": 1,
+                        "multiplier_if_uncertain": 1
+                    },
+                    "datatype": "edtf",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Role Type Date To",
+                    "nodegroup_id": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "nodeid": "38b3f1d6-d97e-11ef-9816-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E61_Time_Primitive",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "country_name",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Country Name",
+                    "nodegroup_id": "42ef797f-e3b8-11ef-9e6c-581122d0684f",
+                    "nodeid": "42ef797f-e3b8-11ef-9e6c-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E44_Place_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "address",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Address",
+                    "nodegroup_id": "7258f5e3-d97e-11ef-ac94-581122d0684f",
+                    "nodeid": "7258f5e3-d97e-11ef-ac94-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E45_Address",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "administrative_division_name",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Administrative Division Name",
+                    "nodegroup_id": "8ad01d81-d97e-11ef-b1fd-581122d0684f",
+                    "nodeid": "8ad01d81-d97e-11ef-b1fd-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E44_Place_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "name",
+                    "config": {
+                        "en": ""
+                    },
+                    "datatype": "string",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Name",
+                    "nodegroup_id": "98045bb9-d97d-11ef-b249-581122d0684f",
+                    "nodeid": "98045bb9-d97d-11ef-b249-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E82_Actor_Appellation",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "administrative_division_type",
+                    "config": {
+                        "rdmCollection": "ba574369-087c-472d-ac4b-0c087a1ef759"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Administrative Division Type",
+                    "nodegroup_id": "8ad01d81-d97e-11ef-b1fd-581122d0684f",
+                    "nodeid": "ab02fbce-d97e-11ef-83b5-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "person_or_organization_category",
+                    "config": {
+                        "rdmCollection": "e3bbb052-aaf7-4556-a96c-ea9f4ef71a34"
+                    },
+                    "datatype": "concept",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Person or Organization Category",
+                    "nodegroup_id": "af438f8b-d97d-11ef-86cf-581122d0684f",
+                    "nodeid": "af438f8b-d97d-11ef-86cf-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "actor_role_type",
+                    "config": {
+                        "rdmCollection": "294e1144-9c23-4ed7-ac0f-8647a3845a2d"
+                    },
+                    "datatype": "concept-list",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": true,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Actor Role Type",
+                    "nodegroup_id": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "nodeid": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E55_Type",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P2_has_type",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                },
+                {
+                    "alias": "role_type_date_from",
+                    "config": {
+                        "fuzzy_day_padding": 1,
+                        "fuzzy_month_padding": 1,
+                        "fuzzy_season_padding": 12,
+                        "fuzzy_year_padding": 1,
+                        "multiplier_if_approximate": 1,
+                        "multiplier_if_both": 1,
+                        "multiplier_if_uncertain": 1
+                    },
+                    "datatype": "edtf",
+                    "description": null,
+                    "exportable": false,
+                    "fieldname": null,
+                    "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                    "hascustomalias": false,
+                    "is_collector": false,
+                    "isrequired": false,
+                    "issearchable": true,
+                    "istopnode": false,
+                    "name": "Role Type Date From",
+                    "nodegroup_id": "cb39e57b-d97d-11ef-8b05-581122d0684f",
+                    "nodeid": "ebe271a5-d97d-11ef-8f3b-581122d0684f",
+                    "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E61_Time_Primitive",
+                    "parentproperty": "http://www.cidoc-crm.org/cidoc-crm/P3_has_note",
+                    "sortorder": 0,
+                    "sourcebranchpublication_id": null
+                }
+            ],
+            "ontology_id": "e6e8db47-2ccf-11e6-927e-b8f6b115d7dd",
+            "publication": {
+                "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                "notes": null,
+                "publicationid": "6c178af4-e3b8-11ef-9b9b-581122d0684f",
+                "published_time": "2025-02-05T05:57:49.874"
+            },
+            "relatable_resource_model_ids": [],
+            "resource_2_resource_constraints": [],
+            "root": {
+                "alias": null,
+                "config": {
+                    "en": ""
+                },
+                "datatype": "semantic",
+                "description": "",
+                "exportable": false,
+                "fieldname": null,
+                "graph_id": "d62102fa-b12e-44c6-a8d9-09e88e864c96",
+                "hascustomalias": false,
+                "is_collector": false,
+                "isrequired": false,
+                "issearchable": true,
+                "istopnode": true,
+                "name": "MAPHSA Person Organization Resource Model v1.1",
+                "nodegroup_id": null,
+                "nodeid": "22317fa4-d96f-11ef-b4c4-581122d0684f",
+                "ontologyclass": "http://www.cidoc-crm.org/cidoc-crm/E39_Actor",
+                "sortorder": 0,
+                "sourcebranchpublication_id": null
+            },
+            "slug": null,
+            "subtitle": {
+                "en": ""
+            },
+            "template_id": "50000000-0000-0000-0000-000000000001",
+            "version": ""
+        }
+    ],
+    "metadata": {
+        "db": "PostgreSQL 16.6 (Ubuntu 16.6-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.2.0-23ubuntu4) 13.2.0, 64-bit",
+        "git hash": "fatal: not a git repository (or any of the parent directories): .git",
+        "os": "Linux",
+        "os version": "6.8.0-52-generic"
+    }
+}

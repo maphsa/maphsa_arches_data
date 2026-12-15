@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <skos:Concept rdf:about="http://localhost:8000/7024abe4-4a65-41a9-bb28-1c5fb83fb834">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/906ddaa2-b549-4b87-8803-d1898f48af02">
+        <dcterms:title xml:lang="en">{"id": "290bb4f7-cd22-40e9-9844-49bbf9288e55", "value": "Country Name"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/8f4b0614-113d-4941-a634-1bcff37e2b07"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7024abe4-4a65-41a9-bb28-1c5fb83fb834"/>
+        <dcterms:identifier xml:lang="en">{"id": "a0b6162a-a8c1-4086-9110-3be5d4da28f3", "value": "http://localhost:8000/906ddaa2-b549-4b87-8803-d1898f48af02"}</dcterms:identifier>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <dcterms:identifier xml:lang="en">{"id": "32203894-3860-45b2-86d3-1ade11e6edd3", "value": "http://localhost:8000/7024abe4-4a65-41a9-bb28-1c5fb83fb834"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "a0da0b68-4147-47d1-b79f-253b4c00853a", "value": "Colombia"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/8f4b0614-113d-4941-a634-1bcff37e2b07">
+    <skos:prefLabel xml:lang="en">{"id": "52bb3662-8a11-4064-8dc8-9278a40127ff", "value": "Brazil"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/906ddaa2-b549-4b87-8803-d1898f48af02"/>
+    <dcterms:identifier xml:lang="en">{"id": "1b07b557-01b1-4a4b-83b5-89c8c69a959b", "value": "http://localhost:8000/8f4b0614-113d-4941-a634-1bcff37e2b07"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

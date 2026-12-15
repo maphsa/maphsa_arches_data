@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <skos:Concept rdf:about="http://localhost:8000/9f141a76-36dc-4bef-a010-60e920b7b015">
+    <skos:prefLabel xml:lang="en">{"id": "eb89e00f-0377-4d59-bb91-3ec33956f7dd", "value": "Gas Proportional Counting (GPC)"}</skos:prefLabel>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/782ef092-23af-44c4-84e8-c7832cc4f45d">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/9f141a76-36dc-4bef-a010-60e920b7b015"/>
+        <dcterms:identifier xml:lang="en">{"id": "0e6cfef0-b26d-4417-86af-1fd8b760ae3a", "value": "http://localhost:8000/782ef092-23af-44c4-84e8-c7832cc4f45d"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/62fdc3b7-ca09-459e-9050-9bcab6812826"/>
+        <dcterms:title xml:lang="en">{"id": "0f49a9df-c1e2-4a32-afbd-24a17faab232", "value": "Analysis Method"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e4ed7341-c984-4821-804a-7823269c6dd7"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <dcterms:identifier xml:lang="en">{"id": "6e58ee46-ba06-48c2-a6cb-bf9fe5ace75a", "value": "http://localhost:8000/9f141a76-36dc-4bef-a010-60e920b7b015"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/62fdc3b7-ca09-459e-9050-9bcab6812826">
+    <skos:prefLabel xml:lang="en">{"id": "b0f364d6-69a1-447a-a14a-6871e0ee0689", "value": "Accelerator Mass Spectrometry (AMS)"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "700416f7-46cd-4595-8338-6df44878f827", "value": "http://localhost:8000/62fdc3b7-ca09-459e-9050-9bcab6812826"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/782ef092-23af-44c4-84e8-c7832cc4f45d"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e4ed7341-c984-4821-804a-7823269c6dd7">
+    <skos:prefLabel xml:lang="en">{"id": "3665ab85-e128-41e9-a36b-1b739e820566", "value": "Liquid Scintillation Counting (LSC)"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "2207c4ef-453f-4915-8bbc-31d5b05ba05b", "value": "http://localhost:8000/e4ed7341-c984-4821-804a-7823269c6dd7"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/782ef092-23af-44c4-84e8-c7832cc4f45d"/>
+  </skos:Concept>
+</rdf:RDF>
